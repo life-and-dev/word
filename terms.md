@@ -30,7 +30,7 @@ keywords: theological terminology, bible translation, Christian jargon, Christia
 | -------------------------------------------------------- | ------------------------------------------------- |
 | [Christian](https://church.ofgod.info/terms/christian)   | A devouted follower of Christ                     |
 | [Firstborn](https://son.ofgod.info/divine/firstborn)     | A title of supremacy, not necessarily birth order |
-| [Melchizedek](https://son.ofgod.info/divine/melchizedek) | An unknown King or Priest of the ancient times    |
+| [Melchizedek](https://son.ofgod.info/name/melchizedek) | An unknown King or Priest of the ancient times    |
 | [Saint](https://church.ofgod.info/terms/saints)          | A righteous person set apart by God               |
 
 ## Places
@@ -63,6 +63,6 @@ keywords: theological terminology, bible translation, Christian jargon, Christia
 | [Name](terms/name.md)                              | Could be a designation, but usually used in the context of authority |
 | [Sabbath](terms/sabbath.md)                        | The set apart day that God commanded people should rest              |
 | [Testimony](terms/testimony.md)                    | The act of publically sharing one's faith and experiences with God   |
-| [Word](https://son.ofgod.info/name/word)           | Speech, statement, utterance, analogy, plan or promise               |
+| [Word](https://son.ofgod.info/title/word)           | Speech, statement, utterance, analogy, plan or promise               |
 
 For see also [Church Terminology](https://church.ofgod.info/terms) for more non-biblical Christian terminology.
