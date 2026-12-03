@@ -58,7 +58,7 @@ For any person or item to be considered holy, they must be:
 In addition, the following are also considered holy:
 
 * [God's Holy Name](https://ofgod.info/name#yhwh) ([reputation or authority](name.md)) (Leviticus 22:32; 1 Chronicles 16:10,35; Ezekiel 36:22-23)
-* [God's Holy Son](https://son.ofgod.info) (Mark 1:24; Luke 1:35, 4:34; John 6:69; Acts 2:27, 13:35; Hebrews 7:26; Psalm 16:10)
+* [God's Holy Son](https://son.ofgod.info/titles/son-of-god) (Mark 1:24; Luke 1:35, 4:34; John 6:69; Acts 2:27, 13:35; Hebrews 7:26; Psalm 16:10)
 * [God's Holy Spirit](https://eternal.family.net.za/god/spirit) (Psalm 51:11; Isaiah 63:10-13; Matthew 1:18, 3:11, 12:32; Luke 11:13; Ephesians 1:13, 4:30; 2 Peter 1:21)
 
 ### Holiness of God

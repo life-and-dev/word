@@ -38,7 +38,7 @@ This historical backdrop is essential for understanding why each Gospel presents
 - **Matthew**: Traditionally attributed to Matthew, a tax collector and one of Jesus' twelve apostles. It is often considered to be written for a Jewish-Christian audience, with the purpose to demonstrate conclusively that Jesus is the promised [Messiah who fulfills Old Testament prophecy](https://prophecies.ofgod.info) and [establishes the Kingdom of God](https://kingdom.ofgod.info).
 - **Mark**: Believed to be written by John Mark, a companion of the apostle Peter. It is directed towards a Roman audience, highlighting Jesus' actions and miracles.
 - **Luke**: Attributed to Luke, a physician and companion of the apostle Paul. It is addressed to a Gentile audience and emphasizes Jesus' compassion and inclusivity.
-- **John**: Traditionally attributed to John, the "beloved disciple." It is a personal testimony "so that you may believe that Jesus is [the Christ](https://kingdom.ofgod.info/christ), [the Son of God](https://son.ofgod.info), and that by believing you may have life in his name" (John 20:31).
+- **John**: Traditionally attributed to John, the "beloved disciple." It is a personal testimony "so that you may believe that Jesus is [the Christ](https://kingdom.ofgod.info/christ), [the Son of God](https://son.ofgod.info/titles/son-of-god), and that by believing you may have life in his name" (John 20:31).
 
 ## Confirmations
 

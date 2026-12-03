@@ -5,7 +5,7 @@ keywords: fellowship, communion, participation, Greek, Syriac
 
 # Fellowship
 
-Fellowship means sharing or participation. John describes fellowship with [the Father](https://ofgod.info), his [Son](https://son.ofgod.info), and one another, and connects it with walking in the light (1 John 1:3–7).
+Fellowship means sharing or participation. John describes fellowship with [the Father](https://ofgod.info), his [Son](https://son.ofgod.info/titles/son-of-god), and one another, and connects it with walking in the light (1 John 1:3–7).
 
 ## Definitions
 

@@ -710,7 +710,7 @@ However, they disagree on the solution:
 | ------------------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
 | Psalm 2:7-11; Romans 8:17 | [Jesus is a fellow heir of God.](/god/son/essence/of-god/parent#jesus-is-an-heir-of-god)                   |
 |                           | [Jesus identified God as his God, but also his Father, distinct from himself.](#how-did-jesus-identified-) | [godhead](/bible/interpretations/rebuttals#godhead) |
-|                           | [There a multiple other witnesses indicating that Jesus is the Son of God.](https://son.ofgod.info)        | [godhead](/bible/interpretations/rebuttals#godhead) |
+|                           | [There a multiple other witnesses indicating that Jesus is the Son of God.](https://son.ofgod.info/titles/son-of-god)        | [godhead](/bible/interpretations/rebuttals#godhead) |
 
 ## How does God relate to the disciples?
 
