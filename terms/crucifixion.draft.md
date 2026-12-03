@@ -16,7 +16,7 @@ The context of John 3 is that:
 
 That is why John wrote:
 
-> And no man hath ascended up to heaven, but [he that came down from heaven](https://eternal.family.net.za/god/son/essence/as-god/incarnation/heaven), even **[the Son of man](https://son.ofgod.info/son-of-man) which is in heaven**.
+> And no man hath ascended up to heaven, but [he that came down from heaven](https://eternal.family.net.za/god/son/essence/as-god/incarnation/heaven), even **[the Son of man](https://son.ofgod.info/titles/son-of-man) which is in heaven**.
 >
 > And as Moses **[lifted up](https://biblehub.com/greek/5312.htm)** the serpent in the wilderness, even so must the Son of man be **[lifted up](https://biblehub.com/greek/5312.htm)**: **That whosoever *believeth in [(trust)](https://eternal.family.net.za/life/faith)* him should not perish, but have eternal [life](https://kingdom.ofgod.info/life).**
 >
@@ -48,7 +48,7 @@ Unlike the gentiles who sacrificed **their children lifes** to foreign gods:
 
 Jesus knew it would be beneficial if he dies:
 
-> And Jesus answered them, saying, "The hour has come for [the Son of Man](https://son.ofgod.info/son-of-man) to be glorified.
+> And Jesus answered them, saying, "The hour has come for [the Son of Man](https://son.ofgod.info/titles/son-of-man) to be glorified.
 >
 > Truly, truly, I say to you, **unless a grain of wheat falls into the earth and dies, it remains alone; but if it dies, it bears much fruit**.
 >

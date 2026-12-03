@@ -137,7 +137,7 @@ In Mark 2:5-10 Jesus directly declares a paralysed man’s sins forgiven, answer
 
 John 5:19-30 supplies an explicit source framework. The Son does what he sees the Father doing, the Father gives judgement to the Son, grants him life in himself and gives him authority to execute judgement. Jesus therefore exercises real personal authority as [the Son](https://son.ofgod.info) and [Christ](https://kingdom.ofgod.info/christ) sent by the Father. Acts 2:22 and 5:30-31 later confirm that God worked through, raised and exalted him, including a role in giving repentance and forgiveness.
 
-Matthew 12:24-32 sets a boundary: speech against [the Son of Man](https://son.ofgod.info/son-of-man) may be forgiven, but blasphemy against the Holy Spirit will not. In context, opponents attribute to evil the work Jesus says he does by God’s Spirit, so the warning concerns hardened maligning and rejection of God’s witness rather than ordinary uncertainty or every careless word. It marks a boundary of forgiveness without narrating Jesus personally forgiving someone.
+Matthew 12:24-32 sets a boundary: speech against [the Son of Man](https://son.ofgod.info/titles/son-of-man) may be forgiven, but blasphemy against the Holy Spirit will not. In context, opponents attribute to evil the work Jesus says he does by God’s Spirit, so the warning concerns hardened maligning and rejection of God’s witness rather than ordinary uncertainty or every careless word. It marks a boundary of forgiveness without narrating Jesus personally forgiving someone.
 
 > "Therefore I say to you,
 >
