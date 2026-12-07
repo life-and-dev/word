@@ -14,6 +14,7 @@ keywords: theological terminology, bible translation, Christian jargon, Christia
 | [Faith](terms/faith.md)                                    | The act of trusting God                                               |
 | [Fellowship](terms/fellowship.md)                          | Participation in shared life with the Father, Jesus, and one another  |
 | [Forgiveness](terms/forgiveness.md)                        | Releases guilt or debt against the offender for wrongdoing            |
+| [Idolatry](terms/idolatry.md)                              | Misplaced allegiance and service                                      |
 | [Love](terms/love.md)                                      | 4 different Greek words are translated as "love"                      |
 | [Mediation](terms/mediator.md)                             | Jesus, the human mediator between the Father and humanity             |
 | [Offering](terms/worship/offering.md)                      | Anything valuable that one voluntarily give up to God                 |
@@ -26,12 +27,12 @@ keywords: theological terminology, bible translation, Christian jargon, Christia
 
 ## Persons or Titles
 
-| Term                                                     | Meaning                                           |
-| -------------------------------------------------------- | ------------------------------------------------- |
-| [Christian](https://church.ofgod.info/terms/christian)   | A devouted follower of Christ                     |
-| [Firstborn](https://son.ofgod.info/divine/firstborn)     | A title of supremacy, not necessarily birth order |
+| Term                                                   | Meaning                                           |
+| ------------------------------------------------------ | ------------------------------------------------- |
+| [Christian](https://church.ofgod.info/terms/christian) | A devouted follower of Christ                     |
+| [Firstborn](https://son.ofgod.info/divine/firstborn)   | A title of supremacy, not necessarily birth order |
 | [Melchizedek](https://son.ofgod.info/name/melchizedek) | An unknown King or Priest of the ancient times    |
-| [Saint](https://church.ofgod.info/terms/saints)          | A righteous person set apart by God               |
+| [Saint](https://church.ofgod.info/terms/saints)        | A righteous person set apart by God               |
 
 ## Places
 
@@ -63,6 +64,6 @@ keywords: theological terminology, bible translation, Christian jargon, Christia
 | [Name](terms/name.md)                              | Could be a designation, but usually used in the context of authority |
 | [Sabbath](terms/sabbath.md)                        | The set apart day that God commanded people should rest              |
 | [Testimony](terms/testimony.md)                    | The act of publically sharing one's faith and experiences with God   |
-| [Word](https://son.ofgod.info/titles/word)           | Speech, statement, utterance, analogy, plan or promise               |
+| [Word](https://son.ofgod.info/titles/word)         | Speech, statement, utterance, analogy, plan or promise               |
 
 For see also [Church Terminology](https://church.ofgod.info/terms) for more non-biblical Christian terminology.
