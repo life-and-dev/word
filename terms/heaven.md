@@ -11,34 +11,9 @@ However, the bible state that when we die [we will be dead](https://kingdom.ofgo
 
 ## Elijah going to Heaven
 
-Many people believed Elijah went directly to this kind of heaven without dying based on the scripture:
+Elijah went up in a whirlwind “into heaven” (2 Kings 2:11-12). Heaven can mean the visible sky, as in Genesis 7:23; 1 Kings 18:44-45; Isaiah 55:10 and Acts 14:15-17. The prophets proposed searching for Elijah on earth (2 Kings 2:16), although the account does not establish his eventual location.
 
-> And as they still went on and talked, behold, chariots of fire and horses of fire separated the two of them. And Elijah went up by a whirlwind into heaven. And Elisha saw it and he cried, “My father, my father! The chariots of Israel and its horsemen!” And he saw him no more. — 2 Kings 11:12 (ESV)
-
-The original Israeli who lived in Elijah's time were not influenced by Greek mythology like us. To them, "heaven" is the sky.  For example:
-
-> He blotted out every living thing that was on the face of the ground, man and animals and creeping things and birds of **the heavens**. — Genesis 7:23 (ESV)
-
-and
-
-> And at the seventh time he said, “Behold, a little cloud like a man's hand is rising from the sea.”
-> And he said, “Go up, say to Ahab, ‘Prepare your chariot and go down, lest the rain stop you.’”
->
-> And in a little while **the heavens** grew black with clouds and wind, and there was a great rain.
->
-> — 1 Kings 18:44-45 (ESV)
-
-and
-
-> For as the rain and the snow come down from **heaven** and do not return there but water the earth... — Isaiah 55:10 (ESV)
-
-The apostles also referred to "heaven" as the sky. For example:
-
-> We also are men, of like nature with you, and we bring you good news, that you should turn from these vain things to a living God, Who made **the heaven** and the earth and the sea and all that is in them. In past generations he allowed all the nations to walk in their own ways. Yet he did not leave himself without witness, for he did good by giving you rains from **heaven** ... — Acts 14:15-17 (ESV)
-
-The prophets did not consider that Elijah has entered some sort of realms of gods, but instead they thought he would eventually be set down somewhere else. That is why they looked for him (2 Kings 2:16).
-
-> While others wanted to search for Elijah, Elisha understood that if God had wanted Elijah there, He would not have moved him. Understanding the customs of the time further helps to clarify this section of Scripture. God had told Elijah to anoint Elisha to succeed him (1 Kings 19:16). According to custom, Elisha could not assume leadership of the prophets as long as Elijah was present. Therefore, in order to allow Elisha to lead, God had to find a way to graciously remove Elijah. He chose to do it by a whirlwind. Elijah was not taken up to the place where God lives, but he was taken up into the air and placed somewhere else. God simply moved Elijah from one place to another and he lived out his days somewhere else. Elijah could not have been taken to heaven to live with God because he lived before the time of Christ. It is Christ’s shed blood that is the only valid payment for all men’s sin, including Elijah’s. If Elijah were already enjoying everlasting life in heaven, there was no need for Christ to come and to die for his sin. — [Spirit and Truth International](https://spiritandtruthonline.org/verses-sometimes-used-to-support-the-idea-that-our-everlasting-future-is-in-heaven/)
+[Spirit and Truth International](https://spiritandtruthonline.org/verses-sometimes-used-to-support-the-idea-that-our-everlasting-future-is-in-heaven/) argues that Elijah was moved elsewhere on earth to make way for Elisha and that Christ’s death was necessary for Elijah’s everlasting life. Others read the account as a [transfer to God’s dwelling](../idioms/from-heaven.draft.md#the-sky-and-elijah) for the passage and the distinction between the sky and divine source.
 
 ## Rewards in heaven
 
@@ -154,22 +129,10 @@ These expressions distinguish the present age from a coming age. They do not, by
 
 ## Idiomatic Usage
 
-> Every good gift and every perfect gift is **from above coming down** from the Father of lights, with whom there is no variation or shadow due to change. — James 1:17 (ESV)
+[“From heaven” is an idiom](../idioms/from-heaven.md#divine-source) can describe divine source or authority, as in the question about John’s baptism in Matthew 21:25. This differs from heaven as the visible sky. James 1:17; Malachi 3:10 and John 1:6 also use language of divine gifts or sending.
 
-James 1:17 says every good gift is "from above comes down" from God the Father. No one thinks good gifts literally fall from the sky. The phrase means God is the source of the gifts.
-
-Other examples are: John the Baptist was "a man sent from God" (John 1:6), and he said [Jesus "comes from above" and "comes from heaven"](https://son.ofgod.info/divine/preexistance#john-313-descended-from-heaven) (John 3:31). Malachi 3:10 speaks of God opening "the windows of heaven" to pour out blessings.
-
-Everyone understood this idiomatically, not literally. For example, when Jesus asked whether John's baptism was "from heaven or from men":
-
-> “The baptism of John, from where did it come?  
-> **From heaven or from man?**”
->
-> And they discussed it among themselves, saying, “If we say, ‘**From heaven**,’ he will say to us, ‘Why then did you not believe him?’
->
-> — Matthew 21:25 (ESV)
-
-The meaning was clear: was God the source of the revelation, or did John devise it himself?
+> [!CAUTION]
+> The application to [Jesus’ heavenly origin](https://son.ofgod.info/divine/preexistance#john-313-descended-from-heaven) in John 3:31 is heavily disputed.
 
 ## Conclusion
 
