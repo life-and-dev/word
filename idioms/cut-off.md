@@ -3,7 +3,7 @@ description: The biblical expression “cut off” in passages about destruction
 keywords: cut off Bible, Genesis 9 flood, Saul descendants, biblical separation
 ---
 
-# Cut Off in the Bible
+# "Cut Off"
 
 Expressions can carry meanings across cultures that their individual words do not reveal. This article explores “cut off” in several biblical contexts.
 

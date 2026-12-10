@@ -3,7 +3,7 @@ description: Heaven as sky and divine source in passages about Elijah, John and 
 keywords: from heaven idiom, Elijah whirlwind, baptism from heaven, heavenly origin
 ---
 
-# From Heaven and the Meaning of Heaven
+# "From Heaven"
 
 Words and expressions can mean different things across cultures. [Heaven](../terms/heaven.md) could mean a literal divine realm where God's angel's exist, however "heaven" also have different meanings depending on the context.
 
