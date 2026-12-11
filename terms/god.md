@@ -24,6 +24,13 @@ In the English language the word "god" generally means:
 >
 > — [Dictionary.com](https://www.dictionary.com/browse/god)
 
+In the English language:
+
+* "God" communicates **ontology**
+* "Lord" communicates **authority**
+
+Paul uses "Lord" almost exclusively for [Jesus](https://son.ofgod.info/name), with the exceptions where the Old Testament quotes include the word "Lord". This is not to be confused with "the LORD" of the Old Testament which is a replacement of [God's real name](https://ofgod.info/name).
+
 ## Hebrew Translations
 
 The word "God" in the Bible is often translated from several Hebrew words. These words can have different meanings depending on their context.
@@ -69,6 +76,14 @@ The Greek text uses the words *theos* or *theou*, which both translate to "God".
 * theou or Θεοῦ:
   * translated as "god" ([Acts 12:22](https://biblehub.com/interlinear/acts/12-22.htm))
   * translated as "God" ([2 Corinthians 4:4](https://biblehub.com/interlinear/2_corinthians/4-4.htm))
+
+[Paul uses theos or θεὸς about 540 times](https://youtube.com/watch?v=m-PU9q8jnZE&si=GtajU8uTuOKL0udw) for:
+
+* 1 for "the god of this world"
+* 1 for "the belly"
+* 2 times for false gods
+* 2 ambiguious cases: Jesus or the Father ([Romans 9:5](https://son.ofgod.info/divine/texts/romans-9-5); [Titus 2:13](https://son.ofgod.info/divine/texts/titus-2-13))
+* Remainder (~530x) refers to "the Father"
 
 ## The One God
 
