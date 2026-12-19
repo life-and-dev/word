@@ -109,7 +109,7 @@ Modern scholars widely agree that Paul wrote these letters to churches and indiv
 
 Some modern scholars use “Deutero-Pauline” for letters attributed to Paul whose authorship they question, proposing that a later writer may have composed them.
 
-* [Ephesians](https://eternal.family.net.za/bible/books/ephesians)
+* [Ephesians](books/ephesians.md)
 * [Colossians](books/colossians.md)
 * 2 Thessalonians
 

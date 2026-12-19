@@ -623,19 +623,19 @@ Proposed resolutions of apparent [contradictions](#contradictions):
 
 Debated [textual variants](#textual-variants):
 
-- [“Through his blood”](#colossians-114---through-his-blood) (Colossians 1:14): The shorter reading is generally preferred, though the longer reading has manuscript support.
-- [The wording of God's mystery](#colossians-22---the-mystery-of-god) (Colossians 2:2): Manuscripts differ in their references to the Father and Christ.
+- [“Through his blood”](#colossians-114---through-his-blood) (Colossians 1:14): The generally preferred shorter reading omits the phrase; the longer reading includes it and has manuscript support. The [longer reading identifies Jesus' blood as God the Father's own blood](https://son.ofgod.info/divine/body-of-god.md#colossians-114-through-his-blood) in support of Christ's divinity. It reads “in whom” as referring to the Father, although the immediately preceding referent is His son. However, [Ephesians 1:7](ephesians.md#chapter-1-spiritual-blessings-in-christ-and-prayer-for-wisdom-ephesians-11-23) links redemption to Christ's blood and does not establish this Christology.
+- [The wording of God's mystery](#colossians-22---the-mystery-of-god) (Colossians 2:2): Manuscripts differ in their references to the Father and Christ. [Ephesians 3:3-6](ephesians.md#chapter-3-the-mystery-revealed-and-pauls-prayer-for-strength-ephesians-31-21) elaborates the mystery.
 - [“Has not seen” or “has seen”](#colossians-218---has-not-seen-vs-has-seen) (Colossians 2:18): Both readings are discussed, with different implications for the criticism of visions.
 
 Unresolved [textual difficulties](#textual-errors), not necessarily errors:
 
-- [The meaning of *stoicheia*](#colossians-28-20---identification-of-elemental-spirits) (Colossians 2:8,20) remains debated.
-- [The Sabbath as a shadow](#colossians-216-17---sabbath-as-shadow) (Colossians 2:16-17) presents a theological tension whose assessment depends on views of the law.
-- [Instructions to slaves and masters](#colossians-322-41---instructions-to-slaves) (Colossians 3:22-4:1) present a moral difficulty, with differing assessments.
+- [The meaning of *stoicheia*](#colossians-28-20---identification-of-elemental-spirits) (Colossians 2:8,20) remains debated. Ephesians 2:2 and [6:12](ephesians.md#chapter-6-households-work-and-spiritual-warfare-ephesians-61-24) mention powers but do not define *stoicheia*.
+- [The Sabbath as a shadow](#colossians-216-17---sabbath-as-shadow) (Colossians 2:16-17) presents a theological tension whose assessment depends on views of the law. [Ephesians 2:14-16](ephesians.md#chapter-2-from-death-to-life-from-division-to-unity-ephesians-21-22) discusses law and reconciliation, not the Sabbath specifically.
+- [Instructions to slaves and masters](#colossians-322-41---instructions-to-slaves) (Colossians 3:22-4:1) present a moral difficulty, with differing assessments. [Ephesians 6:5-9](ephesians.md#chapter-6-households-work-and-spiritual-warfare-ephesians-61-24) tells masters to stop threatening.
 
 Debated [apparent contradictions](#contradictions):
 
-- [The scope of reconciliation and continuing in faith](#colossians-120-vs-123---scope-of-reconciliation) (Colossians 1:20-23): The passage does not explain the outcome for every individual.
-- [Cosmic reconciliation and judgement](#colossians-vs-revelation-on-cosmic-reconciliation) (Colossians 1:20; Revelation 20:10-15): Several approaches are presented.
+- [The scope of reconciliation and continuing in faith](#colossians-120-vs-123---scope-of-reconciliation) (Colossians 1:20-23): The passage does not explain the outcome for every individual. [Ephesians 2:8-10, 14-18](ephesians.md#chapter-2-from-death-to-life-from-division-to-unity-ephesians-21-22) discusses faith and reconciliation without resolving their scope.
+- [Cosmic reconciliation and judgement](#colossians-vs-revelation-on-cosmic-reconciliation): Colossians 1:20 says God the Father reconciles all things through Christ, while Revelation 20:10-15 depicts final judgement and the lake of fire. How this broad reconciliation relates to the fate of those judged remains disputed. [Ephesians 1:10](ephesians.md#chapter-1-spiritual-blessings-in-christ-and-prayer-for-wisdom-ephesians-11-23) echoes unity in Christ, while [5:5-6](ephesians.md#chapter-5-walking-in-love-light-and-wisdom-ephesians-51-33) warns of judgement.
 
-[Pauline authorship](#authorship) also remains disputed.
+[Pauline authorship](#authorship) also remains disputed. The [similarities with Ephesians](ephesians.md#extensive-parallels-with-colossians) do not prove common authorship.
