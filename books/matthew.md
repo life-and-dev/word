@@ -20,14 +20,15 @@ The primary challenge to traditional authorship concerns the literary relationsh
 1. **Markan Priority (Critical Scholarly Consensus):** Most modern biblical scholars conclude that Mark was written first (~65-70 CE), and Matthew was composed later (~80-90 CE) by an anonymous author who used Mark as a primary source. This view argues that if Matthew the apostle had been an eyewitness to Jesus's ministry, he would not need to copy so extensively from Mark, who was not an eyewitness but recorded Peter's testimony secondhand. The heavy literary dependence on Mark suggests the author of Matthew's Gospel was not himself an eyewitness but relied on earlier written sources.
 
 2. **Matthean Priority or Literary Independence (Traditional/Conservative View):** Conservative scholars defend apostolic authorship in several ways: 
+
 - Matthew may have been written first, with Mark abbreviating it; - both may have drawn from common oral or written sources independently;
 - even eyewitnesses commonly used existing sources to structure their accounts in the ancient world, so Matthew's use of Mark as a framework doesn't preclude eyewitness authorship. This view emphasizes that the unanimous early church testimony attributing the Gospel to Matthew should not be dismissed lightly.
 
 ### Key Evidence for Matthean Authorship
 
-*   **Unanimous Early Testimony:** The earliest Christian writers, like Papias (c. 60-130 CE) and Irenaeus (c. 130-202 CE), attribute the Gospel to Matthew. This [unbroken tradition](https://www.atrustworthygospel.com/does-the-early-church-unanimously-testify-that-matthew-wrote-the-gospel-of-matthew/), originating from a time when the apostles' testimony was still accessible, is a powerful argument for his authorship.
-*   **Universal Manuscript Tradition:** Every ancient manuscript of the Gospel that bears a title names Matthew as the author. No competing author was ever suggested in antiquity.
-*   **Internal Clues:** The author's familiarity with Jewish customs, Aramaic, and financial matters are all [internal clues](https://crossexamined.org/what-is-the-internal-evidence-for-the-authorship-of-matthews-gospel/) that fit the profile of a tax collector. The Gospel even uses the name "Matthew" for the tax collector called by Jesus (Matthew 9:9), whereas Mark and Luke use "Levi"—a subtle authorial signature.
+- **Unanimous Early Testimony:** The earliest Christian writers, like Papias (c. 60-130 CE) and Irenaeus (c. 130-202 CE), attribute the Gospel to Matthew. This [unbroken tradition](https://www.atrustworthygospel.com/does-the-early-church-unanimously-testify-that-matthew-wrote-the-gospel-of-matthew/), originating from a time when the apostles' testimony was still accessible, is a powerful argument for his authorship.
+- **Universal Manuscript Tradition:** Every ancient manuscript of the Gospel that bears a title names Matthew as the author. No competing author was ever suggested in antiquity.
+- **Internal Clues:** The author's familiarity with Jewish customs, Aramaic, and financial matters are all [internal clues](https://crossexamined.org/what-is-the-internal-evidence-for-the-authorship-of-matthews-gospel/) that fit the profile of a tax collector. The Gospel even uses the name "Matthew" for the tax collector called by Jesus (Matthew 9:9), whereas Mark and Luke use "Levi"—a subtle authorial signature.
 
 ## Purpose
 
@@ -43,6 +44,7 @@ The Gospel of Matthew’s primary purpose is to **demonstrate conclusively that 
 No canonical biblical book explicitly cites the Gospel of Matthew as a written source. Verification of Matthean material is therefore done by comparing parallel passages, shared traditions, and thematic echoes across other New Testament writings and the Synoptic tradition.
 
 **Parallel Passages for Verification (Merged List)**
+
 - **Baptism and Temptation:** Matthew 3:13–4:11 ~ Mark 1:9–13 ~ Luke 3:21–4:13
 - **Sermon / Beatitudes:** Matthew 5–7 ~ Luke 6:20–49 (partial parallels); James 1–2 and 1 Peter 2–4 reflect Sermon-on-the-Mount themes (trials, speech, mercy, suffering)
 - **Lord's Prayer:** Matthew 6:9–13 ~ Luke 11:2–4
@@ -114,6 +116,7 @@ Chapter 7 warns against judging others (Matthew 7:1-5), teaches prayer persisten
 ### Mighty Works
 
 Jesus demonstrates his authority through ten miracles: 
+
 1. cleansing a leper (Matthew 8:1-4), 
 2. healing the centurion's servant (Matthew 8:5-13), 
 3. healing Peter's mother-in-law and many others (Matthew 8:14-17), 
@@ -253,10 +256,10 @@ The Gospel of Matthew contains several distinctive theological and literary cont
 
 While both Matthew and Luke contain infancy narratives, Matthew's version includes unique elements: 
 
-* Joseph's perspective rather than Mary's, 
-* the magi's visit guided by the star (Matthew 2:1-12), 
-* Herod's massacre of the innocents (Matthew 2:16-18), and 
-* the flight to and return from Egypt (Matthew 2:13-23). 
+- Joseph's perspective rather than Mary's, 
+- the magi's visit guided by the star (Matthew 2:1-12), 
+- Herod's massacre of the innocents (Matthew 2:16-18), and 
+- the flight to and return from Egypt (Matthew 2:13-23). 
 
 These details, each accompanied by fulfillment quotations, establish [Jesus' royal messianic identity](https://prophecies.ofgod.info) and position Him within Israel's exodus typology.
 
@@ -272,15 +275,15 @@ While Luke contains a shorter "Sermon on the Plain" (Luke 6:20-49), Matthew's Se
 
 Matthew contains several parables found in no other Gospel. 
 
-* The weeds among the wheat (Matthew 13:24-30,36-43) teaches patient endurance until final judgment. 
-* The hidden treasure (Matthew 13:44) and the pearl of great value (Matthew 13:45-46) illustrate the kingdom's surpassing worth requiring total commitment. 
-* The net (Matthew 13:47-50) depicts final separation of righteous and wicked. 
-* The unforgiving servant (Matthew 18:23-35) warns that refusal to forgive others results in divine judgment. 
-* The workers in the vineyard (Matthew 20:1-16) demonstrates kingdom grace overturning human merit expectations. 
-* The two sons (Matthew 21:28-32) contrasts verbal profession with actual obedience. 
-* The ten virgins (Matthew 25:1-13) emphasizes preparedness for Christ's return. 
-* The talents (Matthew 25:14-30) teaches faithful stewardship. 
-* The sheep and goats judgment (Matthew 25:31-46) depicts final separation based on treatment of "the least of these."
+- The weeds among the wheat (Matthew 13:24-30,36-43) teaches patient endurance until final judgment. 
+- The hidden treasure (Matthew 13:44) and the pearl of great value (Matthew 13:45-46) illustrate the kingdom's surpassing worth requiring total commitment. 
+- The net (Matthew 13:47-50) depicts final separation of righteous and wicked. 
+- The unforgiving servant (Matthew 18:23-35) warns that refusal to forgive others results in divine judgment. 
+- The workers in the vineyard (Matthew 20:1-16) demonstrates kingdom grace overturning human merit expectations. 
+- The two sons (Matthew 21:28-32) contrasts verbal profession with actual obedience. 
+- The ten virgins (Matthew 25:1-13) emphasizes preparedness for Christ's return. 
+- The talents (Matthew 25:14-30) teaches faithful stewardship. 
+- The sheep and goats judgment (Matthew 25:31-46) depicts final separation based on treatment of "the least of these."
 
 ### Peter Walking on Water
 
@@ -412,11 +415,11 @@ The original prophecy in Isaiah 7:14-16 promises **a sign to King Ahaz**: a virg
 
 #### Scholarly Explanations
 
-* **Typological Interpretation:** Matthew drew a correlation between historical circumstances rather than claiming direct prediction. Both periods (Isaiah's time and Jesus' time) desperately needed God's deliverance, and in both, a child's birth functioned as "a sign of hope that God did not forsake them, but was still with them." This represents typological rather than predictive fulfillment—using an earlier pattern to understand a later one.
+- **Typological Interpretation:** Matthew drew a correlation between historical circumstances rather than claiming direct prediction. Both periods (Isaiah's time and Jesus' time) desperately needed God's deliverance, and in both, a child's birth functioned as "a sign of hope that God did not forsake them, but was still with them." This represents typological rather than predictive fulfillment—using an earlier pattern to understand a later one.
 
-* **Dual/Multiple Fulfillment:** The prophecy had an immediate fulfillment in Isaiah's time (possibly Isaiah's own son or another child) and a later, fuller fulfillment in Christ. This pattern is common in prophetic literature, where near-term historical events prefigure ultimate eschatological realities.
+- **Dual/Multiple Fulfillment:** The prophecy had an immediate fulfillment in Isaiah's time (possibly Isaiah's own son or another child) and a later, fuller fulfillment in Christ. This pattern is common in prophetic literature, where near-term historical events prefigure ultimate eschatological realities.
 
-* **Name Significance:** The name "Immanuel" ("God with us") should not be treated as literal proof of divinity, since the meaning of Hebrew names cannot be taken literally. Other biblical figures bore theologically significant names without being divine (Elijah meant "God Yahweh" but was merely human). The name expressed theological hope rather than ontological identity.
+- **Name Significance:** The name "Immanuel" ("God with us") should not be treated as literal proof of divinity, since the meaning of Hebrew names cannot be taken literally. Other biblical figures bore theologically significant names without being divine (Elijah meant "God Yahweh" but was merely human). The name expressed theological hope rather than ontological identity.
 
 #### Conservative View
 
@@ -433,6 +436,7 @@ Matthew places Jesus' birth during Herod the Great's reign, who died in 4 BCE. L
  Critics claim this *10 year discrepancy* proves at least one Gospel erroneous. Most scholars acknowledge Luke presents greater chronological difficulty (census requiring return to ancestral towns, census allegedly applying to Galilee when Quirinius governed only Judea, etc.). 
  
  Conservative responses include: 
+
  1. Archaeological evidence (Lapis Tiburtinus inscription, though incomplete) suggests Quirinius **may have governed Syria twice**:  once around 4-1 BCE (during Herod's reign) and again in 6 CE, with Luke referring to the earlier census. 
  2. The Greek *prōtē* (Luke 2:2) **could mean "before" rather than "first"**, rendering "this census took place *before* Quirinius was governor of Syria," resolving the difficulty entirely. 
  3. Census enrollments often took years to complete; **a census initiated during Herod's reign may have extended into Quirinius' governorship**.
@@ -486,8 +490,9 @@ While Jerome and Augustine acknowledged difficulty with this passage, conservati
 Matthew mentions both "a donkey, and a colt" (Matthew 21:2), stating the disciples "brought the donkey and the colt and put on them their cloaks, and he sat on them" (Matthew 21:7). Mark, Luke, and John mention only the colt (Mark 11:2,7; Luke 19:30,35; John 12:14-15). Skeptics charge *Matthew invented a second animal* through misunderstanding Zechariah 9:9's Hebrew parallelism ("mounted on a donkey, on a colt, the foal of a donkey"), failing to recognize this describes one animal from two perspectives. 
 
 Conservative response maintains **both animals were present**: 
-* Matthew, emphasizing fulfillment of Zechariah's prophecy for his Jewish audience, mentions both animals; 
-* Mark, Luke, and John focus on the colt Jesus actually rode. 
+
+- Matthew, emphasizing fulfillment of Zechariah's prophecy for his Jewish audience, mentions both animals; 
+- Mark, Luke, and John focus on the colt Jesus actually rode. 
 
 Matthew does not state Jesus rode both animals simultaneously—"sat on them" likely refers to the cloaks placed on both animals rather than to both animals themselves. **The mother donkey accompanied her unbroken colt** (which "no one has ever yet sat," Mark 11:2) to calm it, **a practical consideration when riding an untrained young animal through crowds**. Matthew's dual mention reflects neither error nor misunderstanding but accurate reporting of both animals' presence combined with emphasis on prophetic fulfillment. The other Evangelists, not addressing the same Jewish apologetic concerns, mention **only the animal Jesus rode without denying another's presence**.
 
@@ -508,31 +513,37 @@ The field's name "Field of Blood" fits both accounts: **Matthew emphasizes the b
 ### Explainable Issues
 
 Minor or corrected [textual variants](#textual-variants):
-* Misspelled names in geneology (Matthew 1:3)
-* Only 1 witness (Syriac version) contradict itself (Matthew 1:16)
-* Jesus including the weather in his prophecy (Matthew 16:2b-3)
-* Prayer and fasting for deliverance (Matthew 17:21)
-* Barrabas's full names (Matthew 27:16-17)
-* The spear thrust harmonized from John (Matthew 27:49)
+
+- Misspelled names in geneology (Matthew 1:3)
+- Only 1 witness (Syriac version) contradict itself (Matthew 1:16)
+- Jesus including the weather in his prophecy (Matthew 16:2b-3)
+- Prayer and fasting for deliverance (Matthew 17:21)
+- Barrabas's full names (Matthew 27:16-17)
+- The spear thrust harmonized from John (Matthew 27:49)
 
 Explainable [textual "errors"](#textual-errors):
-* The Immanuel Sign Timeframe (Matthew 1:23)
-* The Birth Chronology (Matthew 2:1)
-* The Nazarene Prophecy (Matthew 2:23)
-* The Mustard Seed Statement (Matthew 13:31-32)
+
+- The Immanuel Sign Timeframe (Matthew 1:23)
+- The Birth Chronology (Matthew 2:1)
+- The Nazarene Prophecy (Matthew 2:23)
+- The Mustard Seed Statement (Matthew 13:31-32)
 
 Explainable [contradictions](#contradictions):
-* The Triumphal Entry (Matthew 21:1-7 cf. Mark 11:1-7; Luke 19:28-38; John 12:12-19)
-* The Death of Judas (Matthew 27:3-10 cf. Acts 1:18-19)
+
+- The Triumphal Entry (Matthew 21:1-7 cf. Mark 11:1-7; Luke 19:28-38; John 12:12-19)
+- The Death of Judas (Matthew 27:3-10 cf. Acts 1:18-19)
 
 ### Concerns
 
 Major [textual variants](#textual-variants):
-* The conclusion of the Lord's Prayer (Matthew 6:13)
-* The inclusion of the trinitarian baptismal formula into The Great Commission (Matthew 28:19)
+
+- The conclusion of the Lord's Prayer (Matthew 6:13)
+- The inclusion of the trinitarian baptismal formula into The Great Commission (Matthew 28:19)
 
 Unexplainable [textual errors](#textual-errors):
-* The Attribution to Jeremiah (Matthew 27:9-10) to prove Jesus divinity
+
+- The Attribution to Jeremiah (Matthew 27:9-10) to prove Jesus divinity
 
 Unexplainable [contradictions](gospels.md#contradictions):
-* None
+
+- None

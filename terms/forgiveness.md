@@ -52,7 +52,7 @@ Scripture presents a recurring moral and covenant pattern.
 3. **The offender repents and turns.** Deuteronomy 30:1-3 connects return to the LORD with restoration. Isaiah 55:6-7, Jeremiah 31:18-20, Joel 2:12-13 and Micah 7:18-19 place mercy beside return to God. Confession acknowledges the wrong; repentance turns from it and changes conduct.
 4. **Atonement is made where God prescribes it.** Leviticus 4:20,26,31,35 repeatedly says that the priest makes atonement and the offender is forgiven. Leviticus 16:30-34 applies cleansing and atonement to Israel’s annual [Day of Atonement](https://kingdom.ofgod.info/christ/body/feasts/atonement).
 5. **Restitution repairs measurable harm.** Leviticus 6:1-5 and Numbers 5:6-8 require restoration plus an added fifth. Zacchaeus later confirms the moral direction by offering substantial restitution (Luke 19:8).
-6. **God grants pardon.** The LORD is “**forgiving iniquity and transgression and sin**” while not treating guilt as harmless (Exodus 34:6-7, ESV). Isaiah 43:25 attributes blotting out transgressions to God himself.
+6. **God grants pardon.** The LORD is “**forgiving iniquity and transgression and sin**” while not treating guilt as harmless (Exodus 34:6-7). Isaiah 43:25 attributes blotting out transgressions to God himself.
 7. **Consequences may remain.** After the LORD says, “I have **pardoned**, according to your word,” the rebellious generation still does not enter the land (Numbers 14:20-23).
 8. **Restoration may follow.** Deuteronomy 30:1-3 anticipates gathered restoration. Jeremiah 31:31-34 joins the new covenant, knowledge of the LORD and remembered sin no more.
 

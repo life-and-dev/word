@@ -90,11 +90,13 @@ This emphasis would have resonated particularly with Ephesian believers, given t
 The letter aims to strengthen believers' faith and deepen their understanding of their identity in Christ. Paul's (or the author's) prayers in Ephesians 1:15-23 and 3:14-21 reveal these pastoral concerns:
 
 **That believers might know**:
+
 - "What is the hope to which he has called you"
 - "What are the riches of his glorious inheritance in the saints"
 - "What is the immeasurable greatness of his power toward us who believe" (Ephesians 1:18-19)
 
 **That believers might be**:
+
 - "Strengthened with power through his Spirit in your inner being"
 - Able "to comprehend with all the saints what is the breadth and length and height and depth"
 - Able "to know the love of Christ that surpasses knowledge"
@@ -156,54 +158,29 @@ Beyond direct quotations, Ephesians contains numerous allusions to Old Testament
 
 ### Extensive Parallels with Colossians
 
-The most striking feature of Ephesians' cross-references is its extraordinary literary relationship with Colossians. Of Ephesians' 155 verses, approximately 73-75 show verbal parallels with Colossians. This represents nearly half the epistle and has led most scholars to conclude either:
+Ephesians and Colossians have a close literary relationship, with shared wording and themes. Scholars propose that Paul wrote both letters, that the author of Ephesians used Colossians, or that both drew on shared traditions. Similarities alone do not establish which explanation is correct. The [chapter-by-chapter summary](#summary) discusses the parallels alongside their differences.
 
-1. Paul wrote both letters simultaneously, covering similar themes for related audiences
-2. The author of Ephesians used Colossians as a source, expanding its themes
-3. Both letters depend on a common earlier source
-
-**Specific Verbal Parallels:**
-
-Some passages show remarkably close wording:
-
-- **Ephesians 6:21-22 and Colossians 4:7-8**: These verses are virtually identical in Greek, describing Tychicus as the letter bearer
-- **Colossians 1:1-2 and Ephesians 1:1-2**: Both openings contain 7 consecutive identical words
-- **Colossians 1:26 and Ephesians 3:9**: Seven consecutive identical words discussing "the mystery"
-- **Colossians 1:14 and Ephesians 1:7**: Five consecutive identical words about redemption
-- **Colossians 2:5 and Ephesians 4:16**: Five consecutive identical words
-
-**Thematic Parallels:**
-
-Beyond verbal similarities, the letters share structural and thematic parallels:
-
-| **Theme** | **Colossians** | **Ephesians** |
-|-----------|---------------|--------------|
-| Christ as head of the body | 1:18, 24 | 1:22-23; 4:15; 5:23 |
-| The mystery revealed | 1:26-27; 2:2; 4:3 | 1:9; 3:3-6, 9; 5:32; 6:19 |
-| Putting off/putting on | 3:8-14 | 4:22-32 |
-| Wives submit to husbands | 3:18 | 5:22-24 |
-| Husbands love wives | 3:19 | 5:25-33 |
-| Children obey parents | 3:20 | 6:1-3 |
-| Fathers and children | 3:21 | 6:4 |
-| Slaves and masters | 3:22-4:1 | 6:5-9 |
-| Prayer requests | 4:2-4 | 6:18-20 |
-| Tychicus as messenger | 4:7-8 | 6:21-22 |
-
-**Key Differences in Treatment:**
-
-While covering similar ground, Ephesians often expands themes treated more briefly in Colossians:
-
-- **Colossians 1:21-22 (2 verses)** on reconciliation becomes **Ephesians 2:11-22 (12 verses)**, extensively developing the Jew-Gentile unity theme
-- **Colossians' household code (3:18-4:1, 15 verses)** becomes **Ephesians' expanded treatment (5:21-6:9, 33 verses)**, particularly elaborating the husband-wife relationship with Christ-church imagery
-- **The "mystery"** in Colossians is primarily Christ himself (Colossians 1:27), while in Ephesians it's specifically the inclusion of Gentiles as fellow heirs (Ephesians 3:6)
+| Theme                      | Colossians        | Ephesians                 |
+| -------------------------- | ----------------- | ------------------------- |
+| Christ's body and headship | 1:18, 24          | 1:22-23; 4:15; 5:23       |
+| The mystery revealed       | 1:26-27; 2:2; 4:3 | 1:9; 3:3-6, 9; 5:32; 6:19 |
+| Putting off/putting on     | 3:8-14            | 4:22-32                   |
+| Wives submit to husbands   | 3:18              | 5:22-24                   |
+| Husbands love wives        | 3:19              | 5:25-33                   |
+| Children obey parents      | 3:20              | 6:1-3                     |
+| Fathers and children       | 3:21              | 6:4                       |
+| Slaves and masters         | 3:22-4:1          | 6:5-9                     |
+| Prayer requests            | 4:2-4             | 6:18-20                   |
+| Tychicus as messenger      | 4:7-8             | 6:21-22                   |
 
 ### References to Ephesians in Other New Testament Books
 
 Unlike Old Testament books that are frequently quoted in the New Testament, Ephesians itself is rarely if ever explicitly quoted by later New Testament writers. However, some scholars detect possible allusions:
 
-**1 Peter**
+#### 1 Peter
 
 First Peter shares numerous themes and some verbal parallels with Ephesians:
+
 - Both contain household codes with similar structure and content (Ephesians 5:21-6:9; 1 Peter 2:18-3:7)
 - Both describe believers as a spiritual house/temple (Ephesians 2:19-22; 1 Peter 2:4-5)
 - Both emphasize putting off the old self and being renewed (Ephesians 4:22-24; 1 Peter 1:14-16)
@@ -211,13 +188,14 @@ First Peter shares numerous themes and some verbal parallels with Ephesians:
 
 Many scholars conclude that 1 Peter knew and utilized Ephesians, though the direction of influence is debated. Peter "does not compartmentalize his thought as well as does Paul," and Romans and Ephesians are "the two books on which Peter most heavily relies."
 
-**2 Peter**
+#### 2 Peter
 
 Second Peter 3:15-16 states: "Count the patience of our Lord as salvation, just as our beloved brother Paul also wrote to you according to the wisdom given him, as he does in all his letters when he speaks in them of these matters." This likely refers to letters circulating in Asia Minor, which would include Colossians and possibly Ephesians. Some scholars believe 2 Peter demonstrates awareness of Ephesians.
 
-**The Pastoral Epistles**
+#### The Pastoral Epistles
 
 First and Second Timothy and Titus share theological emphases with Ephesians, including:
+
 - Church order and the role of apostles and prophets
 - The concept of "sound doctrine"
 - Emphasis on God's plan "before the ages began" (2 Timothy 1:9; cf. Ephesians 1:4)
@@ -240,6 +218,7 @@ While not part of the New Testament canon, early church fathers extensively quot
 ### Statistical Overview
 
 **Ephesians' Use of the Old Testament:**
+
 - Direct quotations: 4-5 (depending on classification)
 - Significant allusions: 15-20 (estimates vary)
 - Verbal echoes and phraseology: numerous
@@ -248,6 +227,7 @@ Compared to Romans (60+ OT quotations) or Galatians (10+ quotations), Ephesians 
 
 **Ephesians' Influence on Other NT Books:**
 Unlike Old Testament books heavily quoted in the New Testament, Ephesians is rarely if ever explicitly quoted by other New Testament writers. Its primary influence appears through:
+
 - Theological concepts adopted by later writers
 - Liturgical and hymnic material possibly shared with other traditions
 - Household codes paralleled in 1 Peter and the Pastoral Epistles
@@ -255,6 +235,7 @@ Unlike Old Testament books heavily quoted in the New Testament, Ephesians is rar
 ### Scholarly Resources on Intertextuality
 
 For those interested in deeper study of Ephesians' intertextual relationships:
+
 - [Intertextual Bible: Ephesians Cross-References](https://intertextual.bible/text/ephesians)
 - [Bible Gateway Cross-Reference Tool](https://www.biblegateway.com/)
 - G.K. Beale and D.A. Carson, *Commentary on the New Testament Use of the Old Testament* (Baker Academic, 2007)
@@ -370,39 +351,41 @@ In summary, Ephesians stands as one of the most securely canonical books in the 
 
 ## Summary
 
-Ephesians presents a majestic vision of God's eternal plan to unite all things in Christ through the church. Unlike many biblical books containing direct divine speeches or prophecies ("Thus says the LORD"), Ephesians is an apostolic letter containing Paul's Spirit-inspired teaching about God's revelation. The entire letter constitutes authoritative Christian doctrine about God's purposes, though it does not present itself as direct quotation of God's words. Rather, it explains and applies divine truth revealed through Christ and the apostles.
+Ephesians presents a vision of God the Father's purpose to unite all things in Christ. Its teaching is presented as apostolic instruction rather than direct divine speech. Christians regard the letter as inspired, while its authorship remains debated.
+
+Ephesians and Colossians are often called the **twin epistles** because of their shared language and themes. Both letters name Paul as author, but scholars debate their authorship and whether one author used the other letter or both drew on shared traditions. Parallels alone do not establish literary dependence, the scope of creation, or the correct reading of disputed passages.
 
 ### Chapter 1: Spiritual Blessings in Christ and Prayer for Wisdom (Ephesians 1:1-23)
 
-**Greeting (Ephesians 1:1-2)**: Paul identifies himself as "an apostle of Christ Jesus by the will of God" and addresses "the saints who are [in Ephesus] and are faithful in Christ Jesus," offering grace and peace from God the Father and the Lord Jesus Christ.
+**Greeting (Ephesians 1:1-2)**: Paul identifies himself as "an apostle of Christ Jesus by the will of God" and addresses "the saints who are [in Ephesus] and are faithful in Christ Jesus," offering grace and peace from God the Father and the Lord Jesus Christ. Colossians 1:1-2 likewise opens with Paul as an apostle by God's will and offers grace and peace from God the Father.
 
 **Spiritual Blessings (Ephesians 1:3-14)**: The letter opens with one of the New Testament's most magnificent theological statements. Paul blesses "the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly places" (Ephesians 1:3). This single Greek sentence spanning verses 3-14 unfolds God's redemptive plan across time:
 
 God "chose us in him before the foundation of the world, that we should be holy and blameless before him" (Ephesians 1:4). This predestination occurred before creation, grounding salvation in God's eternal purpose rather than human merit. God "predestined us for adoption to himself as sons through Jesus Christ, according to the purpose of his will, to the praise of his glorious grace" (Ephesians 1:5-6).
 
-"In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace" (Ephesians 1:7). Redemption—the language of slaves being purchased and freed—comes through Christ's blood, emphasizing the costliness of salvation.
+"In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace" (Ephesians 1:7). Redemption—the language of slaves being purchased and freed—comes through Christ's blood, emphasizing the costliness of salvation. Colossians likewise says that in God's beloved Son **“we have redemption, the forgiveness of sins”** (Colossians 1:13-14).
 
 God "made known to us the mystery of his will, according to his purpose, which he set forth in Christ as a plan for the fullness of time, to unite all things in him, things in heaven and things on earth" (Ephesians 1:9-10). The "mystery" is God's previously hidden plan now revealed: cosmic unity through Christ.
 
 Believers "have obtained an inheritance" and were "sealed with the promised Holy Spirit, who is the guarantee of our inheritance until we acquire possession of it" (Ephesians 1:11-14). The Holy Spirit functions as down payment and guarantee of future complete redemption.
 
-**Paul's Prayer (Ephesians 1:15-23)**: After hearing of the recipients' "faith in the Lord Jesus" and "love toward all the saints" (Ephesians 1:15), Paul prays continually for them. He asks that God "give you the Spirit of wisdom and of revelation in the knowledge of him, having the eyes of your hearts enlightened" (Ephesians 1:17-18).
+**Paul's Prayer (Ephesians 1:15-23)**: After hearing of the recipients' "faith in the Lord Jesus" and "love toward all the saints" (Ephesians 1:15), Paul prays continually for them. He asks that God "give you the Spirit of wisdom and of revelation in the knowledge of him, having the eyes of your hearts enlightened" (Ephesians 1:17-18). Colossians similarly prays that believers be filled with **“the knowledge of his will in all spiritual wisdom and understanding”** (Colossians 1:9).
 
-Paul's prayer has three specific requests: (1) that they know "what is the hope to which he has called you," (2) "what are the riches of his glorious inheritance in the saints," and (3) "what is the immeasurable greatness of his power toward us who believe" (Ephesians 1:18-19).
+Paul's prayer has three specific requests: (1) that they know "what is the hope to which he has called you," (2) "what are the riches of his glorious inheritance in the saints," and (3) "what is the immeasurable greatness of his power toward us who believe" (Ephesians 1:18-19). Colossians' thanksgiving speaks of the **“hope laid up for you in heaven”** (Colossians 1:5).
 
-This power is "the working of his great might that he worked in Christ when he raised him from the dead and seated him at his right hand in the heavenly places, far above all rule and authority and power and dominion, and above every name that is named" (Ephesians 1:20-21). God "put all things under his feet and gave him as head over all things to the church, which is his body, the fullness of him who fills all in all" (Ephesians 1:22-23). This cosmic Christology establishes Christ's absolute supremacy over all spiritual powers.
+This power is "the working of his great might that he worked in Christ when he raised him from the dead and seated him at his right hand in the heavenly places, far above all rule and authority and power and dominion, and above every name that is named" (Ephesians 1:20-21). God "put all things under his feet and gave him as head over all things to the church, which is his body, the fullness of him who fills all in all" (Ephesians 1:22-23). This cosmic Christology establishes Christ's absolute supremacy over all spiritual powers. Colossians calls Christ **“the head of the body, the church”** (Colossians 1:18). Neither parallel confines Colossians' church imagery to one local congregation, nor does it settle the scope of creation in Colossians 1:16.
 
 ### Chapter 2: From Death to Life, From Division to Unity (Ephesians 2:1-22)
 
 **Dead in Sin (Ephesians 2:1-3)**: Paul reminds readers of their former condition: "You were dead in the trespasses and sins in which you once walked, following the course of this world, following the prince of the power of the air" (Ephesians 2:1-2). This "prince of the power of the air" refers to Satan. All humanity once lived "in the passions of our flesh, carrying out the desires of the body and the mind, and were by nature children of wrath" (Ephesians 2:3).
 
-**Made Alive in Christ (Ephesians 2:4-10)**: The dramatic turn comes with "But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ" (Ephesians 2:4-5). Here Paul interjects a parenthetical statement that becomes one of Christianity's most famous declarations: "by grace you have been saved" (Ephesians 2:5).
+**Made Alive in Christ (Ephesians 2:4-10)**: The dramatic turn comes with "But God, being rich in mercy, because of the great love with which he loved us, even when we were dead in our trespasses, made us alive together with Christ" (Ephesians 2:4-5). Here Paul interjects a parenthetical statement that becomes one of Christianity's most famous declarations: "by grace you have been saved" (Ephesians 2:5). Colossians likewise says that God **“made alive together with him”** those dead in their trespasses (Colossians 2:13).
 
-God "raised us up with him and seated us with him in the heavenly places in Christ Jesus" (Ephesians 2:6). Believers already participate in Christ's exalted position—a realized eschatology. God did this "so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus" (Ephesians 2:7).
+God "raised us up with him and seated us with him in the heavenly places in Christ Jesus" (Ephesians 2:6). Believers already participate in Christ's exalted position—a realized eschatology. God did this "so that in the coming ages he might show the immeasurable riches of his grace in kindness toward us in Christ Jesus" (Ephesians 2:7). Colossians speaks of believers being **“raised with him through faith”** (Colossians 2:12) and urges them to seek things above (Colossians 3:1); Ephesians adds that God seated them with Christ in the heavenly places.
 
 Ephesians 2:8-9 contains perhaps the letter's most frequently quoted passage: "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast." This unambiguous statement excludes human merit as the basis for salvation. However, verse 10 immediately clarifies: "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them." Grace produces works; works do not produce grace.
 
-**Breaking Down the Dividing Wall (Ephesians 2:11-22)**: Paul now addresses the specific issue of Jew-Gentile relations. He reminds Gentile believers to "remember that you were at that time separated from Christ, alienated from the commonwealth of Israel and strangers to the covenants of promise, having no hope and without God in the world" (Ephesians 2:12). This was the Gentiles' desperate spiritual condition before Christ.
+**Breaking Down the Dividing Wall (Ephesians 2:11-22)**: Paul now addresses the specific issue of Jew-Gentile relations. He reminds Gentile believers to "remember that you were at that time separated from Christ, alienated from the commonwealth of Israel and strangers to the covenants of promise, having no hope and without God in the world" (Ephesians 2:12). This was the Gentiles' desperate spiritual condition before Christ. Colossians describes believers once alienated as now reconciled **“in his body of flesh by his death”** (Colossians 1:21-22).
 
 "But now in Christ Jesus you who once were far off have been brought near by the blood of Christ. For he himself is our peace, who has made us both one and has broken down in his flesh the dividing wall of hostility" (Ephesians 2:13-14). Christ "abolished the law of commandments expressed in ordinances, that he might create in himself one new man in place of the two" (Ephesians 2:15). The ceremonial law that separated Jews from Gentiles has been fulfilled in Christ, creating one unified humanity.
 
@@ -412,11 +395,11 @@ The church is "built on the foundation of the apostles and prophets, Christ Jesu
 
 ### Chapter 3: The Mystery Revealed and Paul's Prayer for Strength (Ephesians 3:1-21)
 
-**The Mystery of Christ (Ephesians 3:1-13)**: Paul identifies himself as "a prisoner for Christ Jesus on behalf of you Gentiles" (Ephesians 3:1). He reminds them "how the mystery was made known to me by revelation" (Ephesians 3:3). This mystery, "which was not made known to the sons of men in other generations as it has now been revealed to his holy apostles and prophets by the Spirit" (Ephesians 3:5), is explicitly defined: "the Gentiles are fellow heirs, members of the same body, and partakers of the promise in Christ Jesus through the gospel" (Ephesians 3:6).
+**The Mystery of Christ (Ephesians 3:1-13)**: Paul identifies himself as "a prisoner for Christ Jesus on behalf of you Gentiles" (Ephesians 3:1). He reminds them "how the mystery was made known to me by revelation" (Ephesians 3:3). This mystery, "which was not made known to the sons of men in other generations as it has now been revealed to his holy apostles and prophets by the Spirit" (Ephesians 3:5), is explicitly defined: "the Gentiles are fellow heirs, members of the same body, and partakers of the promise in Christ Jesus through the gospel" (Ephesians 3:6). Colossians also describes a mystery formerly hidden and now disclosed, identifying its riches among the Gentiles as **“Christ in you, the hope of glory”** (Colossians 1:26-27). The emphases overlap without making either description exclusive.
 
 Paul received grace "to preach to the Gentiles the unsearchable riches of Christ, and to bring to light for everyone what is the plan of the mystery hidden for ages in God" (Ephesians 3:8-9). The purpose: "so that through the church the manifold wisdom of God might now be made known to the rulers and authorities in the heavenly places" (Ephesians 3:10). The church itself becomes a demonstration to angelic beings of God's wisdom.
 
-**Paul's Second Prayer (Ephesians 3:14-21)**: Paul bows his knees "before the Father, from whom every family in heaven and on earth is named" (Ephesians 3:14-15), praying for believers to be "strengthened with power through his Spirit in your inner being, so that Christ may dwell in your hearts through faith" (Ephesians 3:16-17).
+**Paul's Second Prayer (Ephesians 3:14-21)**: Paul bows his knees "before the Father, from whom every family in heaven and on earth is named" (Ephesians 3:14-15), praying for believers to be "strengthened with power through his Spirit in your inner being, so that Christ may dwell in your hearts through faith" (Ephesians 3:16-17). Colossians also prays that believers be **“strengthened with all power”**, emphasising endurance and patience (Colossians 1:11).
 
 He prays that they, "being rooted and grounded in love, may have strength to comprehend with all the saints what is the breadth and length and height and depth, and to know the love of Christ that surpasses knowledge" (Ephesians 3:17-19). Paradoxically, believers are to "know" the love that "surpasses knowledge"—moving from intellectual assent to experiential reality.
 
@@ -424,21 +407,21 @@ The prayer concludes with a doxology: "Now to him who is able to do far more abu
 
 ### Chapter 4: Unity and the New Life (Ephesians 4:1-32)
 
-**Walking in Unity (Ephesians 4:1-16)**: The letter's ethical section begins with "I therefore, a prisoner for the Lord, urge you to walk in a manner worthy of the calling to which you have been called" (Ephesians 4:1). This involves "humility and gentleness, with patience, bearing with one another in love, eager to maintain the unity of the Spirit in the bond of peace" (Ephesians 4:2-3).
+**Walking in Unity (Ephesians 4:1-16)**: The letter's ethical section begins with "I therefore, a prisoner for the Lord, urge you to walk in a manner worthy of the calling to which you have been called" (Ephesians 4:1). This involves "humility and gentleness, with patience, bearing with one another in love, eager to maintain the unity of the Spirit in the bond of peace" (Ephesians 4:2-3). Colossians calls love **“the bond of perfect harmony”** (Colossians 3:14).
 
 Paul emphasizes unity through sevenfold repetition: "There is one body and one Spirit—just as you were called to the one hope that belongs to your call—one Lord, one faith, one baptism, one God and Father of all, who is over all and through all and in all" (Ephesians 4:4-6).
 
 "But grace was given to each one of us according to the measure of Christ's gift" (Ephesians 4:7). Quoting Psalm 68:18 (with modification), Paul writes: "When he ascended on high he led a host of captives, and he gave gifts to men" (Ephesians 4:8). Christ "gave the apostles, the prophets, the evangelists, the shepherds and teachers, to equip the saints for the work of ministry, for building up the body of Christ" (Ephesians 4:11-12).
 
-The goal is "until we all attain to the unity of the faith and of the knowledge of the Son of God, to mature manhood, to the measure of the stature of the fullness of Christ" (Ephesians 4:13). Believers should "no longer be children, tossed to and fro by the waves and carried about by every wind of doctrine" (Ephesians 4:14), but rather "speaking the truth in love, we are to grow up in every way into him who is the head, into Christ" (Ephesians 4:15).
+The goal is "until we all attain to the unity of the faith and of the knowledge of the Son of God, to mature manhood, to the measure of the stature of the fullness of Christ" (Ephesians 4:13). Believers should "no longer be children, tossed to and fro by the waves and carried about by every wind of doctrine" (Ephesians 4:14), but rather "speaking the truth in love, we are to grow up in every way into him who is the head, into Christ" (Ephesians 4:15). Colossians similarly portrays growth from Christ the head: the whole body, **“nourished and knit together”**, grows with a growth from God (Colossians 2:19). Ephesians gives particular attention to Christ's gifts for building up the body in unity and maturity.
 
 **Putting Off the Old Self (Ephesians 4:17-32)**: Paul commands: "You must no longer walk as the Gentiles do, in the futility of their minds. They are darkened in their understanding, alienated from the life of God because of the ignorance that is in them" (Ephesians 4:17-18). Gentiles "have become callous and have given themselves up to sensuality, greedy to practice every kind of impurity" (Ephesians 4:19).
 
-Believers learned differently: "to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires, and to be renewed in the spirit of your minds, and to put on the new self, created after the likeness of God in true righteousness and holiness" (Ephesians 4:22-24).
+Believers learned differently: "to put off your old self, which belongs to your former manner of life and is corrupt through deceitful desires, and to be renewed in the spirit of your minds, and to put on the new self, created after the likeness of God in true righteousness and holiness" (Ephesians 4:22-24). Colossians also contrasts the old and new self, describing the latter as **“being renewed in knowledge after the image of its creator”** (Colossians 3:9-10).
 
 Practical applications follow: "Therefore, having put away falsehood, let each one of you speak the truth with his neighbor" (Ephesians 4:25). "Be angry and do not sin; do not let the sun go down on your anger, and give no opportunity to the devil" (Ephesians 4:26-27). "Let the thief no longer steal, but rather let him labor, doing honest work with his own hands, so that he may have something to share with anyone in need" (Ephesians 4:28).
 
-"Let no corrupting talk come out of your mouths, but only such as is good for building up, as fits the occasion, that it may give grace to those who hear" (Ephesians 4:29). "And do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption" (Ephesians 4:30). "Let all bitterness and wrath and anger and clamor and slander be put away from you, along with all malice. Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you" (Ephesians 4:31-32).
+"Let no corrupting talk come out of your mouths, but only such as is good for building up, as fits the occasion, that it may give grace to those who hear" (Ephesians 4:29). "And do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption" (Ephesians 4:30). "Let all bitterness and wrath and anger and clamor and slander be put away from you, along with all malice. Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you" (Ephesians 4:31-32). Colossians likewise commands believers to put away anger, slander and lying, and to forgive one another (Colossians 3:8-9,13).
 
 ### Chapter 5: Walking in Love, Light, and Wisdom (Ephesians 5:1-33)
 
@@ -450,13 +433,13 @@ Practical applications follow: "Therefore, having put away falsehood, let each o
 
 A mysterious quotation follows: "Awake, O sleeper, and arise from the dead, and Christ will shine on you" (Ephesians 5:14). This may be an early Christian hymn or baptismal liturgy.
 
-"Look carefully then how you walk, not as unwise but as wise, making the best use of the time, because the days are evil" (Ephesians 5:15-16). "Therefore do not be foolish, but understand what the will of the Lord is. And do not get drunk with wine, for that is debauchery, but be filled with the Spirit" (Ephesians 5:17-18).
+"Look carefully then how you walk, not as unwise but as wise, making the best use of the time, because the days are evil" (Ephesians 5:15-16). "Therefore do not be foolish, but understand what the will of the Lord is. And do not get drunk with wine, for that is debauchery, but be filled with the Spirit" (Ephesians 5:17-18). Ephesians urges believers to address one another in **“psalms and hymns and spiritual songs”** while giving thanks (Ephesians 5:19-20). Colossians similarly joins these songs with teaching, admonition and gratitude as **“the word of Christ”** dwells richly among believers (Colossians 3:16).
 
 **Marriage and the Church (Ephesians 5:21-33)**: Paul introduces the household codes with "submitting to one another out of reverence for Christ" (Ephesians 5:21), establishing mutual submission as the framework.
 
-"Wives, submit to your own husbands, as to the Lord" (Ephesians 5:22), because "the husband is the head of the wife even as Christ is the head of the church, his body, and is himself its Savior" (Ephesians 5:23).
+"Wives, submit to your own husbands, as to the Lord" (Ephesians 5:22), because "the husband is the head of the wife even as Christ is the head of the church, his body, and is himself its Savior" (Ephesians 5:23). Colossians likewise instructs wives and husbands (Colossians 3:18-19).
 
-"Husbands, love your wives, as Christ loved the church and gave himself up for her, that he might sanctify her, having cleansed her by the washing of water with the word" (Ephesians 5:25-26). This sacrificial love aims "to present the church to himself in splendor, without spot or wrinkle or any such thing, that she might be holy and without blemish" (Ephesians 5:27).
+"Husbands, love your wives, as Christ loved the church and gave himself up for her, that he might sanctify her, having cleansed her by the washing of water with the word" (Ephesians 5:25-26). This sacrificial love aims "to present the church to himself in splendor, without spot or wrinkle or any such thing, that she might be holy and without blemish" (Ephesians 5:27). Colossians tells husbands to **“love your wives”** and not be harsh with them (Colossians 3:19); Ephesians develops the instruction further through Christ's love for the church.
 
 "In the same way husbands should love their wives as their own bodies" (Ephesians 5:28). Quoting Genesis 2:24, Paul writes: "Therefore a man shall leave his father and mother and hold fast to his wife, and the two shall become one flesh" (Ephesians 5:31). He then reveals: "This mystery refers to Christ and the church" (Ephesians 5:32).
 
@@ -464,17 +447,18 @@ A mysterious quotation follows: "Awake, O sleeper, and arise from the dead, and 
 
 **Children and Parents (Ephesians 6:1-4)**: "Children, obey your parents in the Lord, for this is right. 'Honor your father and mother' (this is the first commandment with a promise), 'that it may go well with you and that you may live long in the land'" (Ephesians 6:1-3), quoting the Fifth Commandment.
 
-"Fathers, do not provoke your children to anger, but bring them up in the discipline and instruction of the Lord" (Ephesians 6:4).
+"Fathers, do not provoke your children to anger, but bring them up in the discipline and instruction of the Lord" (Ephesians 6:4). Colossians also addresses children and fathers (Colossians 3:20-21).
 
 **Slaves and Masters (Ephesians 6:5-9)**: "Bondservants, obey your earthly masters with fear and trembling, with a sincere heart, as you would Christ" (Ephesians 6:5). They should serve "not by the way of eye-service, as people-pleasers, but as bondservants of Christ, doing the will of God from the heart" (Ephesians 6:6), "knowing that whatever good anyone does, this he will receive back from the Lord" (Ephesians 6:8).
 
-"Masters, do the same to them, and stop your threatening, knowing that he who is both their Master and yours is in heaven, and that there is no partiality with him" (Ephesians 6:9).
+"Masters, do the same to them, and stop your threatening, knowing that he who is both their Master and yours is in heaven, and that there is no partiality with him" (Ephesians 6:9). Colossians also addresses bondservants and tells masters to act **“justly and fairly”**, remembering their Master in heaven (Colossians 3:22-4:1).
 
 **The Armor of God (Ephesians 6:10-20)**: "Finally, be strong in the Lord and in the strength of his might. Put on the whole armor of God, that you may be able to stand against the schemes of the devil" (Ephesians 6:10-11).
 
 "For we do not wrestle against flesh and blood, but against the rulers, against the authorities, against the cosmic powers over this present darkness, against the spiritual forces of evil in the heavenly places" (Ephesians 6:12). This verse establishes the Christian life as spiritual warfare against demonic powers.
 
 "Therefore take up the whole armor of God, that you may be able to withstand in the evil day, and having done all, to stand firm" (Ephesians 6:13). The armor includes:
+
 - "the belt of truth" (Ephesians 6:14)
 - "the breastplate of righteousness" (Ephesians 6:14)
 - feet shod "with the readiness given by the gospel of peace" (Ephesians 6:15)
@@ -482,9 +466,9 @@ A mysterious quotation follows: "Awake, O sleeper, and arise from the dead, and 
 - "the helmet of salvation" (Ephesians 6:17)
 - "the sword of the Spirit, which is the word of God" (Ephesians 6:17)
 
-Paul adds: "praying at all times in the Spirit, with all prayer and supplication" (Ephesians 6:18).
+Paul adds: "praying at all times in the Spirit, with all prayer and supplication" (Ephesians 6:18). Both letters request persistent prayer and prayer for the message. Ephesians asks for bold speech (Ephesians 6:18-20); Colossians asks believers to **“pray also for us”** so God may open a door for the word (Colossians 4:2-4).
 
-**Conclusion (Ephesians 6:21-24)**: Tychicus will inform them of Paul's circumstances (Ephesians 6:21-22). The letter closes: "Peace be to the brothers, and love with faith, from God the Father and the Lord Jesus Christ. Grace be with all who love our Lord Jesus Christ with love incorruptible" (Ephesians 6:23-24).
+**Conclusion (Ephesians 6:21-24)**: Tychicus will inform them of Paul's circumstances (Ephesians 6:21-22). In both closings Tychicus brings news and encouragement: Colossians calls him a **“beloved brother and faithful minister”** (Colossians 4:7-8). The letter closes: "Peace be to the brothers, and love with faith, from God the Father and the Lord Jesus Christ. Grace be with all who love our Lord Jesus Christ with love incorruptible" (Ephesians 6:23-24).
 
 ### Theological Significance
 
@@ -537,6 +521,7 @@ While various biblical texts use marriage imagery for God's relationship with Hi
 After quoting Genesis 2:24 ("Therefore a man shall leave his father and mother and hold fast to his wife, and the two shall become one flesh"), Paul reveals: "This mystery refers to Christ and the church" (Ephesians 5:32). This interpretive move is unique to Ephesians. The letter reads the Genesis account of human marriage as prophetically pointing forward to Christ and the church.
 
 This teaching accomplishes several unique functions:
+
 - It provides the most developed New Testament theology of marriage
 - It elevates marriage to a sacramental or mystical significance beyond social convention
 - It establishes the husband's role as sacrificial love (like Christ's) rather than domination
@@ -592,6 +577,7 @@ Ephesians presents the highest and most developed ecclesiology in the New Testam
 **Universal Rather Than Local**: While Paul's undisputed letters focus on local congregations (the church *in* Corinth, Galatia, etc.), Ephesians presents the church as a universal, cosmic entity. This shift from local to universal ecclesiology is distinctive.
 
 **Three Metaphors in One Book**: Ephesians uniquely combines three major church metaphors in one letter:
+
 - The church as Christ's body (Ephesians 1:22-23, 4:12, 5:23)
 - The church as God's temple/building (Ephesians 2:19-22)
 - The church as Christ's bride (Ephesians 5:25-32)
@@ -625,6 +611,7 @@ Like all ancient documents, Ephesians exists in numerous manuscript copies that 
 The most important and widely debated textual variant in Ephesians concerns the letter's destination. The phrase "in Ephesus" (Greek: *en Ephesō*) in verse 1:1 is absent from several of the earliest and most reliable manuscripts:
 
 **Manuscripts Omitting "in Ephesus":**
+
 - **P46** (Papyrus 46, c. AD 200): The earliest substantial manuscript of Ephesians omits the phrase
 - **א\*** (Codex Sinaiticus, original hand, 4th century): Does not contain "in Ephesus"
 - **B\*** (Codex Vaticanus, original hand, 4th century): Omits the phrase
@@ -632,6 +619,7 @@ The most important and widely debated textual variant in Ephesians concerns the 
 - **Manuscript 424c**: Omits it
 
 **Manuscripts Including "in Ephesus":**
+
 - **א²** (Codex Sinaiticus, later correction): A corrector added the phrase
 - **A** (Codex Alexandrinus, 5th century): Includes it
 - **B²** (Codex Vaticanus, later correction): Added by a corrector
@@ -640,6 +628,7 @@ The most important and widely debated textual variant in Ephesians concerns the 
 - **Most later manuscripts**: Have "in Ephesus"
 
 **Patristic Evidence:**
+
 - **Origen** (c. AD 185-254): Knew manuscripts without the phrase and commented on its absence
 - **Basil of Caesarea** (c. AD 329-379): Explicitly states that ancient copies did not have "in Ephesus" and that the text originally read "to the saints who are and are faithful in Christ Jesus," making a theological point about believers being "those who are"
 - **Tertullian** (c. AD 160-225): Knew the letter but his evidence is less clear
@@ -649,11 +638,13 @@ The overwhelming majority of textual critics conclude that "in Ephesus" is not o
 
 **Implications:**
 This variant strongly supports the circular letter theory discussed in the Historical Environment section. The original text likely read: "Paul, an apostle of Christ Jesus by the will of God, to the saints who are [___] and faithful in Christ Jesus" (Ephesians 1:1), with a blank space where local church names could be inserted during public reading. This explains:
+
 - Why the letter lacks personal greetings despite Paul's three-year ministry in Ephesus
 - Why the content is generic rather than addressing specific local issues
 - Why Paul writes "I have heard of your faith" (Ephesians 1:15), unusual if writing to a church where he ministered extensively
 
 **Modern Translations:**
+
 - Most translations include "in Ephesus" in the text but note the variant in footnotes
 - Some translations bracket the phrase to indicate its textual uncertainty
 - Example (ESV): "Paul, an apostle of Christ Jesus by the will of God, To the saints who are in Ephesus, and are faithful in Christ Jesus" with a footnote: "Some manuscripts lack in Ephesus"
@@ -669,6 +660,7 @@ A significant variant exists in Ephesians 5:30, where some manuscripts contain a
 "For we are members of his body, of his flesh and of his bones"
 
 **Manuscript Evidence:**
+
 - The longer reading appears in later Byzantine manuscripts and is reflected in the Textus Receptus (the Greek text underlying the King James Version)
 - The shorter reading is supported by earlier manuscripts including **P46**, **א**, **B**, **A**, and others
 - External evidence strongly favors the shorter reading
@@ -677,11 +669,13 @@ A significant variant exists in Ephesians 5:30, where some manuscripts contain a
 The phrase "of his flesh and of his bones" likely represents a scribal addition influenced by Genesis 2:23, where Adam says of Eve: "This at last is bone of my bones and flesh of my flesh." Given that Ephesians 5:31 quotes Genesis 2:24 in the following verse, a scribe may have harmonized verse 30 with the Genesis narrative, emphasizing the church's intimate connection to Christ parallel to Eve's connection to Adam.
 
 **Implications:**
+
 - The longer reading doesn't significantly change the meaning—it merely emphasizes the point Paul already makes
 - It demonstrates how scribes sometimes added clarifying or harmonizing material
 - Modern critical editions (NA28, UBS5) adopt the shorter reading based on manuscript evidence
 
 **Translation Differences:**
+
 - **KJV** (based on Textus Receptus): "For we are members of his body, of his flesh, and of his bones"
 - **ESV, NIV, NASB** (based on critical texts): "For we are members of his body"
 
@@ -704,9 +698,11 @@ Minor variations exist in the list of spiritual enemies (rulers, authorities, co
 The text of Ephesians is preserved in numerous Greek manuscripts:
 
 **Major Papyri:**
+
 - **P46** (Chester Beatty Papyrus II, c. AD 200): Contains Ephesians 1-6 and is one of our earliest and most valuable witnesses to the Pauline epistles
 
 **Major Uncial Manuscripts:**
+
 - **א** (Codex Sinaiticus, 4th century): Complete text of Ephesians
 - **B** (Codex Vaticanus, 4th century): Contains Ephesians
 - **A** (Codex Alexandrinus, 5th century): Includes Ephesians
@@ -714,6 +710,7 @@ The text of Ephesians is preserved in numerous Greek manuscripts:
 
 **Text Types:**
 Ephesians manuscripts generally follow the major text types:
+
 - **Alexandrian text** (P46, א, B, A): Generally considered the most reliable
 - **Western text** (D): Sometimes differs from Alexandrian
 - **Byzantine text** (majority of later manuscripts): Represents the standardized medieval text
@@ -723,6 +720,7 @@ Ephesians manuscripts generally follow the major text types:
 Despite these variants, the text of Ephesians is remarkably well preserved:
 
 **High Degree of Certainty:**
+
 - Approximately 98-99% of the text is certain
 - No major doctrine is affected by textual variants
 - Most variants involve minor issues (spelling, word order, articles)
@@ -780,6 +778,7 @@ Early Christian interpreters read Psalm 68 messianically. The psalm's warrior-ki
 
 **Conservative Response:**
 Defenders of biblical inerrancy point out that:
+
 - Ancient Jewish interpretation (Targum) already made this shift
 - Paul is interpreting, not merely quoting
 - The New Testament frequently applies Old Testament texts in creative, Spirit-guided ways
@@ -787,6 +786,7 @@ Defenders of biblical inerrancy point out that:
 
 **Critical Perspective:**
 Critical scholars view this as evidence that:
+
 - The author had access to Aramaic traditions
 - Early Christian interpreters freely adapted Old Testament texts for theological purposes
 - This represents interpretive liberty rather than strict quotation
@@ -798,6 +798,7 @@ Ephesians 5:14 introduces a quotation with the formula "Therefore it says": "Awa
 
 **The Problem:**
 No Old Testament passage matches this quotation. The closest parallel is Isaiah 60:1: "Arise, shine, for your light has come, and the glory of the LORD has risen upon you." However, the differences are substantial:
+
 - Isaiah says "Arise, shine" while Ephesians says "Awake, O sleeper"
 - Isaiah mentions "your light has come" while Ephesians says "Christ will shine on you"
 - Ephesians adds "arise from the dead," not found in Isaiah
@@ -813,6 +814,7 @@ The broad scholarly consensus is that Ephesians 5:14 quotes an early Christian h
 
 **2. Conflation of Multiple Passages:**
 Some scholars argue the quotation amalgamates multiple Old Testament texts:
+
 - Isaiah 26:19: "Your dead shall live; their bodies shall rise"
 - Isaiah 51:17: "Wake yourself, wake yourself, stand up, O Jerusalem"
 - Isaiah 52:1: "Awake, awake, put on your strength, O Zion"
@@ -831,6 +833,7 @@ The quotation may come from an early Christian prophetic utterance, a saying of 
 
 **Conservative Response:**
 Conservative scholars typically adopt the early Christian hymn theory, noting that:
+
 - The quotation formula "Therefore it says" doesn't always introduce Old Testament quotations (it can introduce any authoritative saying)
 - Early Christian prophecy and hymns had authority in the apostolic church
 - The verse fits perfectly in context as baptismal liturgy
@@ -838,6 +841,7 @@ Conservative scholars typically adopt the early Christian hymn theory, noting th
 
 **Critical Perspective:**
 Critical scholars view this as evidence that:
+
 - The author of Ephesians had access to early Christian liturgical traditions
 - The author treated Christian liturgical material as having scriptural authority
 - This reflects a later stage of church development where Christian liturgy was established
@@ -873,6 +877,7 @@ The Greek word *prōtē* can mean "first" in various senses—first in time, fir
 
 **Conservative Response:**
 Defenders argue:
+
 - "First" clearly means "primary" or "most prominent" in context
 - Ancient readers would have understood this as referring to prominence, not sequence
 - The description is accurate when properly understood
@@ -880,6 +885,7 @@ Defenders argue:
 
 **Critical Perspective:**
 Critics suggest:
+
 - This may reflect imprecise knowledge of the Decalogue
 - The author may have carelessly described the commandment
 - It could indicate the author is not Paul (who was trained as a Pharisee and would know the commandments precisely)
@@ -889,6 +895,7 @@ Critics suggest:
 
 **Flexibility in Ancient Quotation:**
 It's important to note that ancient standards for quotation differed significantly from modern expectations. Ancient authors regularly:
+
 - Quoted from memory rather than consulting written texts
 - Adapted quotations to fit their arguments
 - Combined multiple passages
@@ -942,6 +949,7 @@ Ephesians addresses Gentiles tempted to think they must keep Jewish law to be sa
 
 **Critical Perspective:**
 Critical scholars note that:
+
 - This tension has divided Protestant and Catholic theology for centuries
 - Luther famously called James "an epistle of straw" because of this apparent contradiction
 - Different New Testament authors may have genuinely held different views on the faith-works relationship
@@ -1000,6 +1008,7 @@ First Corinthians addresses believers denying future bodily resurrection, so Pau
 
 **Critical Perspective:**
 This eschatological shift is one of the strongest arguments for deutero-Pauline authorship:
+
 - Paul's theology in undisputed letters maintains future eschatological tension
 - Ephesians' realized eschatology reflects theological development beyond Paul
 - The shift from imminent expectation (1 Thessalonians) to settled church order (Ephesians) suggests considerable time elapsed
@@ -1053,6 +1062,7 @@ Galatians addresses who can be saved and how (not by Jewish law but by faith). E
 
 **Critical Perspective:**
 Critical scholars note:
+
 - Galatians represents Paul's radical theological vision
 - The household codes represent accommodation to society, possibly added by later editors or reflecting deutero-Pauline conservatism
 - This tension reflects the church's struggle between radical gospel implications and social survival
@@ -1078,6 +1088,7 @@ Paul's earlier letters address specific local problems (factions in Corinth, Jud
 
 **Critical Perspective:**
 This shift from local to universal ecclesiology is another indicator of deutero-Pauline authorship:
+
 - Paul's undisputed letters focus on local communities
 - Ephesians' universal ecclesiology reflects later theological development
 - The emphasis on church as cosmic entity suggests second-generation Christian reflection
@@ -1090,10 +1101,4 @@ Paul's early letters convey imminent expectation of Christ's return (1 Thessalon
 
 **Role of the Law:**
 Paul's undisputed letters extensively discuss the Jewish law's role (Romans, Galatians). Ephesians mentions it only briefly (Ephesians 2:15) without the detailed argumentation found in Romans or Galatians. This shift may reflect a predominantly Gentile audience for whom law debates were no longer central.
-
-### Conclusion
-
-The contradictions between Ephesians and other biblical books range from apparent to substantive. Conservative scholars generally find harmonizing explanations that preserve both Pauline authorship and biblical consistency. Critical scholars view these contradictions as evidence of different authorship, theological development within early Christianity, or both.
-
-The interpretation one adopts depends on broader theological commitments: whether Scripture must be entirely consistent, whether theological development over time is acceptable, and whether pseudonymous authorship (writing in Paul's name after his death) is compatible with biblical authority. Both harmonizing and critical approaches acknowledge the real differences and offer frameworks for understanding them. The careful student of Scripture benefits from understanding both perspectives and wrestling honestly with the tensions the text presents.
 

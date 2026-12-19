@@ -110,7 +110,7 @@ Modern scholars widely agree that Paul wrote these letters to churches and indiv
 Some modern scholars use “Deutero-Pauline” for letters attributed to Paul whose authorship they question, proposing that a later writer may have composed them.
 
 * [Ephesians](https://eternal.family.net.za/bible/books/ephesians)
-* Colossians
+* [Colossians](books/colossians.md)
 * 2 Thessalonians
 
 #### Pastoral Epistles
@@ -174,12 +174,14 @@ These writings are not part of the biblical canons of major Christian traditions
 
 ## Missing books or scriptures
 
-The following passages quote sources that do not exist in our modern bibles:
+The following passages refer to writings or use words that are not always identifiable with an exact surviving source. Some may paraphrase or summarise existing scriptures.
 
-* Matthew 26:24 / Mark 14:21
-* Matthew 27:3-10 (A copy of the prophecy in Zechariah 11:4-17 survived, but the original prophecy from Jeremiah is lost)
-* Luke 18:31-33
-* Luke 24:46-49
-* John 5:38
-* Ephesians 5:14
-* 2 Corinthians 6:16-18 (Might potentially paraphrase Leviticus 26:12 and Isaiah 52:11, but it is not an exact quote)
+* Matthew 26:24 / Mark 14:21 refer generally to what is written about the Son of Man, without identifying a specific passage.
+* Matthew 27:3-10 attributes a prophecy to Jeremiah, although its wording has a close parallel in Zechariah 11:12-13. Jeremiah 18:1-4, 19:1-13 and 32:6-9 also contain related themes. The attribution does not prove that a prophecy from Jeremiah was lost.
+* Luke 18:31-33 refers generally to what the prophets wrote about the Son of Man, without identifying a specific passage.
+* Luke 24:46-49 summarises what is written about the Christ, without identifying a specific passage.
+* John 5:38 does not quote or identify a written source. John 5:39 refers to the Scriptures more generally.
+* 1 Corinthians 5:9 refers to an earlier letter from Paul to the Corinthians which cannot be identified today.
+* 2 Corinthians 6:16-18 uses language with parallels in Leviticus 26:12, Isaiah 52:11 and 2 Samuel 7:14, but does not quote them exactly.
+* Ephesians 5:14 introduces words without identifying their source. Their exact source is uncertain.
+* Colossians 4:16 refers to a letter from Laodicea. Its identity is uncertain. It may be Ephesians, but the reference does not prove that it is lost or inspired Scripture.
