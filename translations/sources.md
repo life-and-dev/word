@@ -144,7 +144,6 @@ flowchart LR
         GREEK[Ancient Greek manuscripts]
         OLGOS[Old Latin Gospels]
         VGOS[Vulgate Gospels]
-        VUL[Latin Vulgate: NT]
         PESH[Syriac Peshitta: 22-book NT]
         KHAB[Khabouris manuscript]
         CRAW[Crawford Aramaic manuscript]
@@ -160,9 +159,8 @@ flowchart LR
     end
     GREEK -.->|manuscript evidence for: Erasmus and later TR editors| TR
     GREEK -.->|manuscript evidence for: selections vary by edition| CRITICAL
-    VUL -->|translated into| DR
+    VGOS -->|translated into| DR
     OLGOS -->|revised into| VGOS
-    VGOS -.->|part of| VUL
     TR -->|translated into| KJV
     TR -->|translated into| AFR53
     KJV -->|revised into| NKJV
