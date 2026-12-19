@@ -71,55 +71,65 @@ The diagram identifies the Khabouris manuscript and a Crawford Aramaic manuscrip
 
 ## Illustrative Text Lineage
 
-The diagrams show selected Old Testament and New Testament source and revision relationships, not every manuscript, edition or translation. Arrow labels distinguish transmission, manuscript witnesses, edition bases, translation, consultation, textual evidence and revision. Revision does not replace use of source texts. No arrow claims that one named surviving witness was copied from another.
+The diagrams show selected relationships between Old Testament and New Testament texts, not every manuscript, edition or translation. Solid arrows point from a source or earlier text to a result. Dashed arrows show reported sources, manuscript evidence or membership, not necessarily direct copying or common ancestry.
+
+> [!TIP]
+> Labels describe different relationships:
+>
+> - **Transmitted into**: texts were copied and passed on into a later tradition.
+> - **Base manuscript for**: an editor used a manuscript as the text for an edition. An edition is a prepared version of a text, often with notes on alternative readings.
+> - **Represented in editions**: editions generally present text from the tradition, though their manuscript bases and editorial choices may differ.
+> - **Manuscript evidence for**: selected manuscripts supplied evidence for an edition; the arrow does not identify every manuscript used.
+> - **Witness to**: a manuscript represents a textual tradition, without implying direct copying from another manuscript.
+> - **Translated into**: a source supplied language for a translation. A portion label limits the relationship to the books or passages indicated.
+> - **Revised into**: an earlier text was changed to produce a later version. Revisers may also use other source texts.
+> - **Reported sources for**: sources reported for a translation, without necessarily implying direct copying.
+> - **Part of**: a text is included in a larger collection, without implying that every part has the same history.
 
 **Old Testament sources**
 
 ```mermaid
 flowchart LR
     subgraph ANCIENT["Ancient textual traditions"]
-        HEBAN[Ancient Hebrew biblical texts]
-        ARAM[Ancient Aramaic biblical texts]
-        MT[Masoretic tradition: Hebrew and Aramaic]
-        DSS[Dead Sea Scrolls]
+        HEBAN[Ancient Hebrew texts]
+        ARAM[Ancient Aramaic texts]
+        MT[Masoretic tradition]
         LEN[Leningrad Codex]
+        LXX[Septuagint]
+        JEROME[Jerome Latin OT]
+        PESH[Syriac Peshitta]
+        VUL[Latin Vulgate]
     end
     subgraph EDITIONS["Modern printed and digital Hebrew scholarly editions"]
         HEB[Hebrew editions]
-        BHS[BHS: one Hebrew edition]
+        BHS[BHS edition]
     end
-    HEBAN -->|transmission| MT
-    ARAM -->|transmission: Aramaic passages| MT
-    HEBAN -.->|manuscript witnesses| DSS
-    ARAM -.->|manuscript witnesses: selected texts| DSS
-    MT -->|manuscript witness| LEN
-    HEBAN -->|Greek translations: book by book| LXX[Septuagint]
-    ARAM -->|Greek translations: selected texts| LXX
-    HEBAN -->|Hebrew manuscripts: translation of many books| JEROME[Jerome Latin OT]
-    ARAM -.->|reported sources: Tobit and Judith| JEROME
-    JEROME -->|Latin OT books| VUL[Latin Vulgate]
-    KJV -->|revision| NKJV
-    MT -->|base| KJV[KJV]
-    MT -->|base| AFR53["AFR 1933/53"]
-    LEN -->|base| BHS
-    BHS -.->|example of| HEB
-    BHS -->|base| AFR83[AFR 1983]
-    BHS -->|base| AFR2020[AFR 2020]
-    BHS -->|base| ESV[ESV]
-    BHS -->|base| NLT[NLT]
-    LXX -.->|consultation| ESV
-    DSS -.->|consultation| ESV
-    DSS -.->|consultation| NLT
-    HEB -->|base| NIV[NIV]
-    HEB -->|base| NASB95[NASB 1995]
-    HEB -->|base| NASB20[NASB 2020]
-    NASB95 -->|revision| LSB
-    LXX -->|base: deuterocanonical books| AFR2020
-    VUL -->|translation| DR[Douay–Rheims]
-    PESH[Syriac Peshitta] -->|translation: Peshitta-based portions| LAMSA[Lamsa]
-    PESH -->|translation: Peshitta-based portions| ANT[Antioch]
-    LXX -->|main source| PWL[PWL]
-    PESH -->|main source| PWL
+    HEBAN -->|transmitted into| MT
+    ARAM -->|transmitted into: Aramaic passages| MT
+    MT -->|represented in editions| HEB
+    HEBAN -->|translated into: books translated into Greek| LXX
+    ARAM -->|translated into: selected texts| LXX
+    HEBAN -->|translated into: many books| JEROME
+    ARAM -.->|reported sources for: Tobit and Judith| JEROME
+    KJV -->|revised into| NKJV
+    MT -->|translated into| KJV
+    MT -->|translated into| AFR53
+    LEN -->|base manuscript for| BHS
+    BHS -->|translated into| AFR83
+    BHS -->|translated into| AFR2020
+    BHS -->|translated into| ESV
+    BHS -->|translated into| NLT
+    HEB -->|translated into| NIV
+    HEB -->|translated into| NASB95
+    NASB95 -->|revised into| NASB20
+    NASB95 -->|revised into| LSB
+    LXX -->|translated into: deuterocanonical books| AFR2020
+    LXX -->|translated into: portions| PWL
+    PESH -->|translated into: portions| PWL
+    PESH -->|translated into: Peshitta-based portions| LAMSA
+    PESH -->|translated into: Peshitta-based portions| ANT
+    JEROME -.->|part of: Latin OT books| VUL
+    VUL -->|translated into| DR
 ```
 
 The ancient Hebrew and Aramaic nodes represent multiple textual traditions, not single surviving originals. Arrows describe relevant texts or passages, not sources used equally for every book. The Masoretic tradition includes Hebrew and Aramaic passages. The [Dead Sea Scrolls](https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction) include witnesses to different textual forms; they do not depend on the Leningrad Codex or modern editions. Modern Hebrew editions are printed or digital scholarly products.
@@ -130,52 +140,56 @@ The [Septuagint](https://tyndalehouse.com/2023/11/09/the-septuagint/) includes t
 
 ```mermaid
 flowchart LR
-    subgraph GREEK["Greek sources"]
-        GMS[Greek NT manuscript witnesses]
-        BYZ[Byzantine text pattern]
-        TR[TR editions]
-        ALEX[Manuscripts with Alexandrian readings]
-        CRIT[Critical Greek editions]
-        UBS3[UBS3 Greek edition]
-        UBS4C[UBS4 corrected Greek edition]
-        UBS4NA27[UBS4 and NA27 Greek editions]
+    subgraph ANCIENT["Ancient textual traditions"]
+        GREEK[Ancient Greek manuscripts]
+        OLGOS[Old Latin Gospels]
+        VGOS[Vulgate Gospels]
+        VUL[Latin Vulgate: NT]
+        PESH[Syriac Peshitta: 22-book NT]
+        KHAB[Khabouris manuscript]
+        CRAW[Crawford Aramaic manuscript]
     end
-    EVID[Early translations and patristic quotations]
-    GMS -.->|textual evidence| CRIT
-    GMS -.->|textual evidence| UBS3
-    GMS -.->|textual evidence| UBS4C
-    GMS -.->|textual evidence| UBS4NA27
-    EVID -.->|textual evidence| CRIT
-    EVID -.->|textual evidence| UBS3
-    EVID -.->|textual evidence| UBS4C
-    EVID -.->|textual evidence| UBS4NA27
-    GMS -->|Greek witnesses: Gospel revision| VGOS[Vulgate Gospels]
-    OLGOS[Old Latin Gospels] -->|revision| VGOS
-    VGOS -->|part of| VUL[Latin Vulgate: NT]
-    BYZ -.->|shared textual affinity| TR
-    TR -->|base| KJV[KJV]
-    TR -->|base| AFR53["AFR 1933/1953"]
-    KJV -->|revision| NKJV
-    ALEX -.->|textual evidence| CRIT
-    CRIT -->|base| ESV[ESV]
-    CRIT -->|base| NIV[NIV]
-    CRIT -->|base| NASB95[NASB 1995]
-    CRIT -->|base| NASB20[NASB 2020]
-    NASB95 -->|revision| LSB
-    UBS3 -->|base| AFR83[AFR 83]
-    UBS4C -->|base| AFR2020[AFR 2020]
-    UBS4NA27 -->|base| NLT[NLT]
-    VUL -->|translation| DR[Douay–Rheims]
-    PESH[Syriac Peshitta: 22-book NT] -->|translation: Peshitta-based portions| LAMSA[Lamsa]
-    PESH -->|translation: Peshitta-based portions| ANT[Antioch]
-    PESH -->|manuscript| KHAB[Khabouris manuscript]
-    KHAB -->|source: 22-book NT| PWL[PWL]
-    CRAW[Crawford Aramaic manuscript] -->|source: 2 Peter, 2–3 John, Jude, Revelation| PWL
+    subgraph EDITIONS["Greek scholarly editions"]
+        TR[TR editions]
+        subgraph CRITICAL["Critical Greek scholarly editions"]
+            CRIT[Critical Greek editions]
+            UBS3[UBS3 Greek edition]
+            UBS4C[UBS4 corrected Greek edition]
+            UBS4NA27[UBS4 and NA27 Greek editions]
+        end
+    end
+    GREEK -.->|manuscript evidence for: Erasmus and later TR editors| TR
+    GREEK -.->|manuscript evidence for: selections vary by edition| CRITICAL
+    VUL -->|translated into| DR
+    OLGOS -->|revised into| VGOS
+    VGOS -.->|part of| VUL
+    TR -->|translated into| KJV
+    TR -->|translated into| AFR53
+    KJV -->|revised into| NKJV
+    CRIT -->|translated into| ESV
+    CRIT -->|translated into| NIV
+    CRIT -->|translated into| NASB95
+    CRIT -->|translated into| NASB20
+    NASB95 -->|revised into| NASB20
+    NASB95 -->|revised into| LSB
+    UBS3 -->|translated into| AFR83
+    UBS4C -->|translated into| AFR2020
+    UBS4NA27 -->|translated into| NLT
+    KHAB -.->|witness to: 22-book NT| PESH
+    PESH -->|translated into: Peshitta-based portions| LAMSA
+    PESH -->|translated into: Peshitta-based portions| ANT
+    PESH -->|translated into: 22-book NT| PWL
+    KHAB -->|translated into: 22-book NT| PWL
+    CRAW -->|translated into: 2 Peter, 2–3 John, Jude, Revelation| PWL
 ```
 
-The Gospel arrows describe revision of Old Latin against Greek witnesses, not the history of the entire Vulgate New Testament ([Bible Odyssey](https://www.bibleodyssey.org/articles/vulgate/)). Critical Greek editions are editorial texts using evidence from Greek manuscripts, early translations and patristic quotations ([NTVMR](https://ntvmr.uni-muenster.de/el_GR/about)). These categories represent multiple witnesses, not a single archetype or a claim that every witness contributed to every edition.
+The Greek manuscript node represents multiple witnesses, not a single manuscript or a claim that every witness was used in every edition. Erasmus's 1516 edition drew on a small group of Greek manuscripts; the TR comprises multiple editions with their own editorial histories ([Combs](https://dbts.edu/wp-content/uploads/1996/10/Erasmus-and-the-Textus-Receptus-Combs.pdf)). Critical editions, including UBS3, corrected UBS4, UBS4 and NA27, use broader manuscript evidence, with selections varying by edition ([study of the Greek New Testament](https://epub.ub.uni-muenchen.de/42767/)); the arrows do not assert a particular manuscript was used in each edition.
 
-*For simplicity's sake, the above graphs does not repeat base sources for revised editions.*
+The [PWL publisher](https://www.padwlewe.org.za/Vertaling.html) identifies the Peshitta and Khabouris manuscript as sources for its core New Testament. Khabouris witnesses the 22-book Peshitta; the Crawford arrow covers the other five books, not the Peshitta core.
+
+The Gospel revision arrow does not describe the history of the entire Vulgate New Testament; the Old Latin Gospels were revised against Greek witnesses ([Bible Odyssey](https://www.bibleodyssey.org/articles/vulgate/)). Critical Greek editions are editorial texts using evidence from Greek manuscripts, early translations and patristic quotations ([NTVMR](https://ntvmr.uni-muenster.de/el_GR/about)). Patristic quotations are quotations by early Christian writers. These categories represent multiple witnesses, not a single original or a claim that every witness contributed to every edition.
+
+For simplicity, the diagrams do not repeat source texts for revised editions. A revision arrow does not mean that the revisers used only the earlier translation. [Lockman](https://www.lockman.org/new-american-standard-bible-nasb/about-nasb-2020/) describes NASB 2020 as an update of NASB 1995.
 
 The [Leningrad Codex is the base of BHS](https://www.die-bibel.de/en/biblia-hebraica-stuttgartensia); the [ESV preface](https://www.esv.org/preface/) identifies BHS as its Old Testament base and describes consultation of the Dead Sea Scrolls and Septuagint. Byzantine readings have an affinity with the TR. Manuscripts containing Alexandrian readings contribute evidence to modern critical Greek editions, but are not their sole basis ([SBL](https://www.sbl-site.org/assets/pdfs/pubs/067009P-front.pdf)).
 
