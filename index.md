@@ -17,25 +17,15 @@ In addition, many people tend to confuse "the Word of God" with [the pre-incarna
 
 ## Defining the Bible
 
-The Bible is considered by many Christians to be [the most authoritative book](inspired.md) in Christianity. It is a collection of many [books](https://eternal.family.net.za/bible/books) that were historically written by many [authors](authors.md) over centuries.
+The Bible is considered by many Christians to be [the most authoritative book](inspired.md) in Christianity. It is a collection of many [books](books.md) that were historically written by many [authors](authors.md) over centuries.
 
-The Bible contains diverse literary forms including historical narratives, laws, poetry, wisdom literature, apocalyptic writings, epistles, and the gospels. Many biblical [concepts](https://eternal.family.net.za/bible/concepts) are expressed through [metaphors](https://eternal.family.net.za/bible/metaphors) and [symbolism](https://eternal.family.net.za/bible/symbolism).
+The Bible contains diverse literary forms including historical narratives, laws, poetry, wisdom literature, apocalyptic writings, epistles, and the gospels. Many biblical [terms](terms.md) are expressed through [metaphors](https://eternal.family.net.za/bible/metaphors), [symbolism](symbolism.md) and [idioms](idioms.md).
 
 ## The Authenticity of the Bible
 
-[The formation of the biblical canon was a gradual process that took several centuries](https://www.britannica.com/topic/canon-of-the-New-Testament): important milestones include Athanasius' 367 CE Festal Letter (which lists the 27 New Testament books) and the regional councils of Hippo (393) and Carthage (397) that affirmed similar lists.
+[The formation of the biblical canon was a gradual process that took several centuries](https://www.britannica.com/topic/canon-of-the-New-Testament).
 
 [The books of the Bible](books.md) themselves were not invented out of later human creativity but were [drawn from earlier writings and traditions—especially the Hebrew scriptures](https://www.britannica.com/topic/Hebrew-Bible) (the Torah, the Prophets, and the Writings), collections of prophetic oracles, historical records, liturgical texts, and letters.
-
-### [Textual Variants](../son/son-as-man/textual-variants.md)
-
-A **textual variant** is any difference in wording between [manuscript copies of biblical texts](https://en.wikipedia.org/wiki/Textual_criticism_of_the_New_Testament). When ancient scribes hand-copied Scripture, they occasionally made changes—whether intentional (clarifications, harmonizations) or unintentional (spelling errors, skipped words, word order changes). [Textual criticism](https://www.britannica.com/topic/textual-criticism) is the scholarly discipline that compares these manuscripts to reconstruct the most likely original wording.
-
-The text of New Testament books exists in thousands of manuscript copies containing variations arising from scribal transmission over centuries. 
-
-Modern critical editions such as [Nestle-Aland 28th edition (NA28)](https://www.academic-bible.com/en/bible-society-and-biblical-studies/greek-new-testament/) and [United Bible Societies 5th edition (UBS5)](https://www.academic-bible.com/en/bible-society-and-biblical-studies/greek-new-testament/comparison-na28-ubs5/) present the same reconstructed Greek text with [critical apparatuses documenting significant variants](https://hendricksonpublishers.blog/2019/09/19/whats-the-difference-between-the-na28-and-the-ubs5/). While the UBS apparatus focuses on variants important for translation, the NA28 apparatus provides comprehensive documentation for scholarly study. 
-
-Though textual scholars estimate [between 200,000 and 400,000 total textual variants](https://bible.org/article/number-textual-variants-evangelical-miscalculation) exist across all New Testament manuscripts, [the vast majority represent minor spelling differences, word order variations, or copyist errors](https://en.wikipedia.org/wiki/Textual_variants_in_the_New_Testament) that do not affect doctrine or meaning. [Less than 1% of variants are both "meaningful" and "viable"](https://danielbwallace.com/2013/09/09/the-number-of-textual-variants-an-evangelical-miscalculation/) in terms of affecting interpretation.
 
 ### Bible Translations
 
@@ -56,12 +46,6 @@ The Bible is not a textbook written for Christians in the twenty-first century. 
 If the Bible were a simple textbook, we would not need a [personal relationship with God](https://kingdom.ofgod.info/life/righteousness). We would only need to follow a set of instructions in our textbooks and then we would have our ticket to heaven. But that is not how it works. God is seeking believers who will voluntarily seek His presence (Psalm 63:1; Jeremiah 29:13; James 4:8) by worshipping Him in spirit and in truth (John 4:24).
 
 However, we should not discard our Bibles. Instead, here are some practical guidelines on how to make sense of the Bible and common pitfalls for new believers who are not familiar with the structure of the Bible.
-
-### Understanding the Original Languages
-
-Unlike English, both Hebrew and Greek do not have lowercase letters. In both languages, the same word can have multiple meanings depending on context.
-
-Therefore, it is up to the translator's [interpretation](https://eternal.family.net.za/bible/interpretations) to decide how a scripture should be translated. This is often [influenced by the church denomination](https://eternal.family.net.za/kingdom/church/history) that sponsored the translation. Thankfully, the repetitive Hebrew style of writing and different witnesses from Bible times provide ways to cross-check important concepts.
 
 ### The Importance of Personal Study
 
@@ -98,15 +82,16 @@ The original Bible authors did not write indices or lookup books. They assumed r
 
 #### Understand Translation Choices
 
-* Unlike the English word ["God"](https://eternal.family.net.za/bible/concepts/god), the Greek and Hebrew equivalents can also mean an important person. Translators usually render this as "lord" when referring to a human, but there are cases where they incorrectly translated it to "God" when the Almighty God was not referenced. Context is crucial for determining which "god" is addressed.
+* Unlike the English word ["God"](terms/god.md), the Greek and Hebrew equivalents can also mean an important person. Translators usually render this as "lord" when referring to a human, but there are cases where they incorrectly translated it to "God" when the Almighty God was not referenced. Context is crucial for determining which "god" is addressed.
 * [God's identifying name was replaced with "Lord"](https://ofgod.info/name) in most English Bibles. This can cause confusion since important humans or angelic beings are also called "lords." However, some translations use the uppercase "LORD" to mark this change.
 * Some Hebrew names have been replaced with English names in the KJV. For example, the Hebrew name Ya'akov (יַעֲקֹב) was transliterated to Koine Greek as Iákōbos (Ἰάκωβος), to Latin as Iacomus, to Old French as Jaimes, and finally to the English "James." While the correct pronunciation of names has little impact on the Bible's message, the meanings of names often get lost in translation. For example, the prophecy about "Immanuel" focuses on the meaning of the name (Matthew 1:22-23).
 
 #### Avoid Bible Tales
 
-Avoid relying on ["bible" tales](https://eternal.family.net.za/bible/tales) written to entertain children. These are often shortened and oversimplified versions that can be deceiving.
+Avoid relying on ["bible" tales](tales.md) written to entertain children. These are often shortened and oversimplified versions that can be deceiving.
 
 For example, to mention just a few:
+
 * Some artworks depict Noah's Ark as a large ship with Noah's family and animals on deck. This is not how the ark or the flood experience was described in the Bible.
 * People commonly assume a whale swallowed Jonah, which makes his story seem unbelievable. While the Bible does not state exactly what happened to Jonah, these assumptions tend to make the account seem like an unbelievable fable for children.
 * Jesus is often depicted as a tall, skinny Catholic priest in a white robe. While we do not have a photo of Jesus, the chances that he could have obtained such clothes in his lifetime are very low, and he would not have stood out in the crowd. It would not have been necessary for Judas Iscariot to point him out if he had looked different from the ordinary Jew of his time.
