@@ -13,7 +13,7 @@ Many Christians refer to the Bible as ***"the Word of God"*** and while the Bibl
 
 The Word of God is God's own words, which include God's personal commands, promises, laws, revelations, and teachings. While the Bible includes these [inspired texts](inspired.md), it also contains non-inspired texts, such as historical records, witness accounts, and teachings from human commentators, which are technically not God's own words.
 
-In addition, many people tend to confuse "the Word of God" with [the pre-incarnated form of Jesus Christ](https://son.ofgod/word). While Jesus Christ taught "the Word of God" and the Bible contains Jesus' commands, promises, laws, revelations, and teachings, Jesus is not literally the Bible itself. The Christian term *"preaching Christ"* is a shortening of **preaching [the message of Christ](https://kingdom.ofgod/christ)**.
+In addition, many people tend to confuse "the Word of God" with [the pre-incarnated form of Jesus Christ](https://son.ofgod/titles/word). While Jesus Christ taught "the Word of God" and the Bible contains Jesus' commands, promises, laws, revelations, and teachings, Jesus is not literally the Bible itself. The Christian term *"preaching Christ"* is a shortening of **preaching [the message of Christ](https://kingdom.ofgod/christ)**.
 
 ## Defining the Bible
 
