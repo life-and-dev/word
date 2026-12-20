@@ -160,7 +160,7 @@ Unlike Old Testament books heavily quoted in the New Testament, Ephesians is rar
 
 For those interested in deeper study of Ephesians' intertextual relationships:
 
-- [Intertextual Bible: Ephesians Cross-References](https://intertextual.bible/text/ephesians)
+- [Intertextual Bible: Ephesians Cross-References](https://intertextual.bible/read/ephesians)
 - [Bible Gateway Cross-Reference Tool](https://www.biblegateway.com/)
 - G.K. Beale and D.A. Carson, *Commentary on the New Testament Use of the Old Testament* (Baker Academic, 2007)
 - [New Testament Use of the Old Testament - Roger Nicole](https://www.bible-researcher.com/nicole.html)

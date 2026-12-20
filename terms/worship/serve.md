@@ -9,7 +9,7 @@ The English word "serve" often carries a broad range of meanings. It can range f
 
 There are different Greek words that are all translated to the same English word "serve" in our modern English bibles.
 
-For example, in the same [ESV translation](./nature.md#bible-translations) Jesus said:
+For example, in the same [ESV translation](../../translations.md) Jesus said:
 
 > The Son of Man came not to be ***served*** but to ***serve***” — Matthew 20:28 (ESV)
 
@@ -17,7 +17,7 @@ but then Jesus also said:
 
 > “**If anyone *serves* me**, he must follow me; and where I am, there will my servant be also. **If anyone *serves* me**, the Father will honor him.” — John 12:26 (ESV)
 
-Jesus did not contradict himself. This is a result of [confusing translations](./nature.md#bible-translations).
+Jesus did not contradict himself. This is a result of [confusing translations](../../translations.md).
 
 |                                 | [Worship Service](#worship-service)                                 | [General Minister Service](#general-minister-service)             | [Obedient Bondage Service](#obedient-bondage-service)                           |
 | ------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------- |
@@ -55,11 +55,11 @@ The following scriptures use the Greek word "latreuó":
 
 > No longer will there be anything accursed, but the throne of God and of the Lamb will be in it, and His servants will **worship** *(latreuó)* Him. — Revelation 22:3 (ESV)
 
-"latreuó" is always used in connection to worship God and never as a form of worship service to Jesus. [Jesus was worshipped differently](./nature.md#worship). This kind of worship service is forbidden to anyone other than God Himself:
+"latreuó" is always used in connection to worship God and never as a form of worship service to Jesus. [Jesus was worshipped differently](https://son.ofgod.info/divine/worship). This kind of worship service is forbidden to anyone other than God Himself:
 
 > Jesus said to him, “Be gone, Satan! For it is written, ‘You shall worship the Lord your God and Him only shall you **serve** *(latreuó)*.’” — Matthew 4:9-10 (ESV)
 
-> Jesus answered him, “It is written, “‘You shall [worship](./nature.md#worship) the Lord your God, and Him only shall you **serve** *(latreuó)*.’” — Luke 4:8 (ESV)
+> Jesus answered him, “It is written, “‘You shall [worship](https://son.ofgod.info/divine/worship) the Lord your God, and Him only shall you **serve** *(latreuó)*.’” — Luke 4:8 (ESV)
 
 > Therefore God gave them up in the lusts of their hearts to impurity, to the dishonoring of their bodies among themselves, because they exchanged the truth about God for a lie and worshiped and **served** *(latreuó)* the creature rather than the Creator, Who is blessed forever! — Romans 1:25 (ESV)
 

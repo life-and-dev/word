@@ -13,7 +13,7 @@ However, the bible state that when we die [we will be dead](https://kingdom.ofgo
 
 Elijah went up in a whirlwind “into heaven” (2 Kings 2:11-12). Heaven can mean the visible sky, as in Genesis 7:23; 1 Kings 18:44-45; Isaiah 55:10 and Acts 14:15-17. The prophets proposed searching for Elijah on earth (2 Kings 2:16), although the account does not establish his eventual location.
 
-[Spirit and Truth International](https://spiritandtruthonline.org/verses-sometimes-used-to-support-the-idea-that-our-everlasting-future-is-in-heaven/) argues that Elijah was moved elsewhere on earth to make way for Elisha and that Christ’s death was necessary for Elijah’s everlasting life. Others read the account as a [transfer to God’s dwelling](../idioms/from-heaven.draft.md#the-sky-and-elijah) for the passage and the distinction between the sky and divine source.
+[Spirit and Truth International](https://spiritandtruthonline.org/verses-sometimes-used-to-support-the-idea-that-our-everlasting-future-is-in-heaven/) argues that Elijah was moved elsewhere on earth to make way for Elisha and that Christ’s death was necessary for Elijah’s everlasting life. Others read the account as a [transfer to God’s dwelling](../idioms/from-heaven.md#the-sky-and-elijah) for the passage and the distinction between the sky and divine source.
 
 ## Rewards in heaven
 

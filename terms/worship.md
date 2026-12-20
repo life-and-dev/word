@@ -115,16 +115,16 @@ Critiques of this view point to instances in the New Testament where individuals
 
 > Then Abraham said to his young men, “Stay here with the donkey; I and the boy will go over there and **worship** and come again to you.”
 >
-> And Abraham took the wood of the [burnt offering](sacrifice.md) and laid it on Isaac his son. And he took in his hand the fire and the knife. So they went both of them together.
+> And Abraham took the wood of the [burnt offering](worship/sacrifice.md) and laid it on Isaac his son. And he took in his hand the fire and the knife. So they went both of them together.
 >
 > And Isaac said to his father Abraham, “My father!”  
 > And he said, “Here I am, my son.”
-> He said, “Behold, the fire and the wood, but where is the lamb for a [burnt offering](offering.md)?”  
-> Abraham said, “God will provide for himself the lamb for a [burnt offering](sacrifice.md), my son.”
+> He said, “Behold, the fire and the wood, but where is the lamb for a [burnt offering](worship/offering.md)?”  
+> Abraham said, “God will provide for himself the lamb for a [burnt offering](worship/sacrifice.md), my son.”
 >
 > — Genesis 22:5-8 (ESV)
 
-Abraham and Isaac did not go over there to sing hymns to the LORD. Abraham prepared to [sacrifice](sacrifice.md) his son to God (Genesis 22:1-2).
+Abraham and Isaac did not go over there to sing hymns to the LORD. Abraham prepared to [sacrifice](worship/sacrifice.md) his son to God (Genesis 22:1-2).
 
 > Now He said to Moses, “Come up to the LORD, you and Aaron, Nadab and Abihu, and seventy of the elders of Israel, and **worship** from afar. And Moses alone shall come near the LORD, but they shall not come near; nor shall the people go up with him.”
 >
@@ -138,7 +138,7 @@ Abraham and Isaac did not go over there to sing hymns to the LORD. Abraham prepa
 
 Instead of a musical performance, the biblical text describes a ritual sacrifice:
 
-> And he rose early in the morning, and **built an altar** at the foot of the mountain, and twelve pillars according to the twelve tribes of Israel. Then he sent young men of the children of Israel, who **offered [burnt offerings](sacrifice.md) and sacrificed peace offerings** of oxen to the LORD. And Moses took half the blood and put it in basins, and half the blood he sprinkled on the altar. Then he took the Book of the Covenant and read in the hearing of the people.
+> And he rose early in the morning, and **built an altar** at the foot of the mountain, and twelve pillars according to the twelve tribes of Israel. Then he sent young men of the children of Israel, who **offered [burnt offerings](worship/sacrifice.md) and sacrificed peace offerings** of oxen to the LORD. And Moses took half the blood and put it in basins, and half the blood he sprinkled on the altar. Then he took the Book of the Covenant and read in the hearing of the people.
 >
 > And they said, “All that the LORD has said we will do, and be obedient.”  
 > And Moses took the blood, sprinkled it on the people, and said, “This is the blood of the covenant which the LORD has made with you according to all these words.”

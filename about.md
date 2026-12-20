@@ -23,7 +23,7 @@ This careful examination isn't about doubting God's Word, but instead it's about
 
 I write independently, unaffiliated with any church or organization, without sponsorship. This freedom allows me to follow where God's Word leads without institutional constraints.
 
-I've been [wrong before](disclaimer.md), and I'll make mistakes again. That's why I invite you to [correct my errors](edit.md) when you find them. Iron sharpens iron (Proverbs 27:17), and your insights make this resource better for everyone.
+I've been [wrong before](disclaimer.md), and I'll make mistakes again. That's why I invite you to correct my errors when you find them. Iron sharpens iron (Proverbs 27:17), and your insights make this resource better for everyone.
 
 ## An Invitation to Examine
 

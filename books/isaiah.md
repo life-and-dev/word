@@ -459,7 +459,7 @@ Later editors—likely prophetic scribes during the 7th or 6th century BCE—saw
 
 ##### Conservative Evangelical View
 
-Scholars like [John N. Oswalt](https://www.eerdmans.com/Products/0802825281/the-book-of-isaiah-chapters-139.aspx) and [Gleason Archer](https://www.amazon.com/Encyclopedia-Bible-Difficulties-Gleason-Archer/dp/0310431670) defend the prophecy as genuinely predictive:
+Scholars like [John N. Oswalt](https://www.eerdmans.com/9780802825292/the-book-of-isaiah-chapters-139) and [Gleason Archer](https://www.amazon.com/dp/0310431670) defend the prophecy as genuinely predictive:
 
 - The "70 years" is symbolic, representing Babylon's empire period (606-539 BCE), not literal abandonment
 - "Forgotten" means loss of commercial prominence, not physical destruction
@@ -501,6 +501,7 @@ Isaiah presents **God as both unchangeable** (Isaiah 31:2: "he does not call bac
 This seems to contradict passages that attribute evil to Satan or human free will (e.g., James 1:13: "God... tempts no one").
 
 #### Explanations
+
 - **Different Meanings of "Evil":** The Hebrew word רָע (ra) in Isaiah 45:7 means "calamity," "disaster," or "hardship" and not moral evil. God creates circumstances of judgment and disaster as **responses to sin**, not moral evil itself.
 - **Monotheistic Polemic:** Against Babylonian dualism (which had separate gods for good and evil), Isaiah asserts Yahweh's sovereignty over all circumstances, both blessing and calamity.
 - **Theological Distinction:** God is sovereign over all events (including using calamity for judgment) without being the author of moral evil. He permits evil and uses it for His purposes without originating it.
@@ -516,6 +517,7 @@ Isaiah identifies the servant as Israel (Isaiah 49:3: "You are My servant, Israe
 **All manuscript witnesses (Masoretic Text, Septuagint, Dead Sea Scrolls) unanimously include "Israel."** The scholarly conjecture is based on logical difficulty, not textual evidence. See H.M. Orlinsky, "'Israel' in Isa. XLIX, 3" (1967) for academic discussion.
 
 #### Explanations
+
 - **Corporate and Individual:** The servant represents both the nation (corporately) and an ideal individual (possibly the future messiah). Ancient texts often moved fluidly between corporate and individual identities.
 - **Israel and Israel's Representative:** The servant is Israel's ideal representative—what Israel was called to be but failed to achieve. This representative Israelite accomplishes Israel's mission.
 - **Multiple Referents:** Different servant passages may refer to different figures—some to Israel, others to a specific individual.
@@ -527,6 +529,7 @@ Christians see progressive revelation culminating in Christ as the ultimate Serv
 Isaiah 6:1,5 reports: "I saw the Lord sitting upon a throne... my eyes have seen the King, the LORD of hosts!" Yet [Exodus 33:20](https://en.wikipedia.org/wiki/Exodus_33) states: "You cannot see My face, for man shall not see Me and live."
 
 #### Explanations
+
 - **Theophany vs. Direct Vision:** Isaiah saw a vision or theophany (divine manifestation) rather than God's direct essence. Exodus refers to seeing God's full, unmediated glory.
 - **Degrees of Revelation:** God reveals Himself in various ways and degrees. No human can see God's essential being directly, but God grants visions of His glory adapted to human capacity.
 
@@ -538,8 +541,8 @@ The credibility of Isaiah rests primarily on the fulfillment of its prophecies. 
 
 Every measurable aspect of these prophecies was fulfilled according to historians. These prophecies demonstrate Isaiah's divine inspiration through accurately predicting specific historical events that came to pass exactly as foretold.
 
-| Verse                 | Prophecy                                                                                       |
-| :-------------------- | :--------------------------------------------------------------------------------------------- |
+| Verse                 | Prophecy                                                                                         |
+| :-------------------- | :----------------------------------------------------------------------------------------------- |
 | Isaiah 10:12          | [The Punishment of Assyria](https://prophecies.ofgod.info/political/isaiah-10-12)                |
 | Isaiah 13:19-20       | [The Destruction of Babylon](https://prophecies.ofgod.info/political/isaiah-13-19)               |
 | Isaiah 16:14          | [The Doom of Moab](https://prophecies.ofgod.info/political/isaiah-16-14)                         |
@@ -562,12 +565,12 @@ Every aspect of these prophecies was completely fulfilled according to Jesus or 
 | Verse           | Prophecy                                                                                                   |
 | :-------------- | :--------------------------------------------------------------------------------------------------------- |
 | Isaiah 6:9-10   | [People will hear but not understand](https://prophecies.ofgod.info/christian/isaiah-6-9)                  |
-| Isaiah 7:14     | [The Virgin Birth](https://prophecies.ofgod.info/christian/isaiah-7-14)                                    |
-| Isaiah 8:13-14  | [The Stone of Stumbling](https://prophecies.ofgod.info/christian/isaiah-8-13)                              |
-| Isaiah 9:6      | [The Child with Four Titles](https://prophecies.ofgod.info/christian/isaiah-9-6)                           |
-| Isaiah 10:21-22 | [The Remnant of Israel](https://prophecies.ofgod.info/christian/isaiah-10-21)                              |
+| Isaiah 7:14     | [The Virgin Birth](https://prophecies.ofgod.info/trinitarian/isaiah-7-14)                                  |
+| Isaiah 8:13-14  | [The Stone of Stumbling](https://prophecies.ofgod.info/christian/isaiah-8-14)                              |
+| Isaiah 9:6      | [The Child with Four Titles](https://prophecies.ofgod.info/trinitarian/isaiah-9-6)                         |
+| Isaiah 10:21-22 | [The Remnant of Israel](https://prophecies.ofgod.info/political/isaiah-10-21)                              |
 | Isaiah 22:22    | [The Key of David](https://prophecies.ofgod.info/messianic/isaiah-22-22)                                   |
-| Isaiah 25:8     | [Defeat of Death](https://prophecies.ofgod.info/christian/isaiah-25-8)                                     |
+| Isaiah 25:8     | [Defeat of Death](https://prophecies.ofgod.info/messianic/isaiah-25-8)                                     |
 | Isaiah 28:16    | [Foundation Stone in Zion](https://prophecies.ofgod.info/christian/isaiah-28-16)                           |
 | Isaiah 40:3     | [The Voice in the Wilderness](https://prophecies.ofgod.info/christian/isaiah-40-3)                         |
 | Isaiah 44:3     | [The Outpouring of the Spirit](https://prophecies.ofgod.info/christian/isaiah-44-3)                        |
@@ -583,11 +586,11 @@ Every aspect of these prophecies was completely fulfilled according to Jesus or 
 | Isaiah 53:11-12 | [Makes Many Righteous / Numbered with Transgressors](https://prophecies.ofgod.info/messianic/isaiah-53-11) |
 | Isaiah 53:12a   | [Exaltation and Victory](https://prophecies.ofgod.info/messianic/isaiah-53-12a)                            |
 | Isaiah 53:12c   | [Intercession for Enemies](https://prophecies.ofgod.info/messianic/isaiah-53-12c)                          |
-| Isaiah 54:13    | [Taught by God](https://prophecies.ofgod.info/christian/isaiah-54-13)                                      |
+| Isaiah 54:13    | [Taught by God](https://prophecies.ofgod.info/trinitarian/isaiah-54-13)                                    |
 | Isaiah 55:3     | [The Sure Mercies of David](https://prophecies.ofgod.info/christian/isaiah-55-3)                           |
 | Isaiah 60:6     | [The Visit of the Magi](https://prophecies.ofgod.info/christian/isaiah-60-6)                               |
 | Isaiah 65:1     | [The Call of the Gentiles](https://prophecies.ofgod.info/christian/isaiah-65-1)                            |
-| Isaiah 66:24    | [The Unquenchable Fire](https://prophecies.ofgod.info/christian/isaiah-66-24)                              |
+| Isaiah 66:24    | [The Unquenchable Fire](https://prophecies.ofgod.info/christian)                                           |
 
 ### Partially Fulfilled
 
@@ -598,15 +601,15 @@ Only some aspects of these prophecies were fulfilled, representing dual fulfillm
 | Isaiah 11:1-5 | [Descended from Jesse](https://prophecies.ofgod.info/messianic/isaiah-11-1)       |
 | Isaiah 35:5-6 | [Miracles of Healing](https://prophecies.ofgod.info/messianic/isaiah-35-5)        |
 | Isaiah 42:1-4 | [The Beloved Servant of God](https://prophecies.ofgod.info/messianic/isaiah-42-1) |
-| Isaiah 61:1-2 | [The Anointed Proclaimer](https://prophecies.ofgod.info/messianic/isaiah-61-1)    |
+| Isaiah 61:1-2 | [The Anointed Proclaimer](https://prophecies.ofgod.info/messianic)                |
 
 ### Biblical Fulfillment
 
 Old Testament biblical authors agree these prophecies were fulfilled, but no historic evidence can be provided. These represent miraculous events recorded only in Scripture without independent verification.
 
-| Verse         | Prophecy                                                                             |
-| :------------ | :----------------------------------------------------------------------------------- |
-| Isaiah 38:7-8 | [The Sun's Shadow Going Backward](https://prophecies.ofgod.info/political/isaiah-38-7) |
+| Verse         | Prophecy                                                                   |
+| :------------ | :------------------------------------------------------------------------- |
+| Isaiah 38:7-8 | [The Sun's Shadow Going Backward](https://prophecies.ofgod.info/political) |
 
 ### Future Fulfillment
 
@@ -621,38 +624,43 @@ No aspect of these prophecies has yet been fulfilled, however it is still possib
 
 Conflicting strong evidence could be provided that these prophecies were fulfilled or unfulfilled, but it depends on the prophecy's interpretation. These cases involve textual complexity or historical ambiguity.
 
-| Verse       | Prophecy                                                                             |
-| :---------- | :----------------------------------------------------------------------------------- |
-| Isaiah 23:1 | [Judgment and Restoration of Tyre](https://prophecies.ofgod.info/future/isaiah-23-1) |
+| Verse       | Prophecy                                                                           |
+| :---------- | :--------------------------------------------------------------------------------- |
+| Isaiah 23:1 | [Judgment and Restoration of Tyre](https://prophecies.ofgod.info/future/isaiah-23) |
 
 ### Explainable Issues
 
 Minor or corrected [textual variants](#textual-variants):
-* "Turn away from man" verse missing (Isaiah 2:22)
-* "Lion" vs "seer" (Isaiah 21:8)
-* Verses in different order or absent from some manuscripts (Isaiah 38:21-22)
-* Different punctuation affects meaning of "in the wilderness" (Isaiah 40:3)
-* Difficult Hebrew word in Suffering Servant passage (Isaiah 52:14)
+
+- "Turn away from man" verse missing (Isaiah 2:22)
+- "Lion" vs "seer" (Isaiah 21:8)
+- Verses in different order or absent from some manuscripts (Isaiah 38:21-22)
+- Different punctuation affects meaning of "in the wilderness" (Isaiah 40:3)
+- Difficult Hebrew word in Suffering Servant passage (Isaiah 52:14)
 
 Explainable [textual errors](#textual-errors):
-* Chronological Issues in Isaiah's Ministry (Isaiah 1:1, 6:1)
-* Mathematical/Numerical Issues (Isaiah 7:8)
-* Geographical Confusion (Isaiah 13:17, 21:2)
-* The Sun's Shadow Going Backward (Isaiah 38:7-8)
+
+- Chronological Issues in Isaiah's Ministry (Isaiah 1:1, 6:1)
+- Mathematical/Numerical Issues (Isaiah 7:8)
+- Geographical Confusion (Isaiah 13:17, 21:2)
+- The Sun's Shadow Going Backward (Isaiah 38:7-8)
 
 Explainable [contradictions](#contradictions):
-* The Death of King Ahaz (Isaiah 14:28-32 cf. 2 Kings 16)
-* God's Changeability (Isaiah 31:2 cf. Isaiah 38:1-5)
-* God Creating Evil (Isaiah 45:7 vs. Other Texts)
-* The Suffering Servant's Identity (Isaiah 49:3 cf. Isaiah 49:5-6)
-* God's Visibility (Isaiah 6 vs. Exodus 33)
+
+- The Death of King Ahaz (Isaiah 14:28-32 cf. 2 Kings 16)
+- God's Changeability (Isaiah 31:2 cf. Isaiah 38:1-5)
+- God Creating Evil (Isaiah 45:7 vs. Other Texts)
+- The Suffering Servant's Identity (Isaiah 49:3 cf. Isaiah 49:5-6)
+- God's Visibility (Isaiah 6 vs. Exodus 33)
 
 ### Interpretation Issues
 
 [Textual variants](#textual-variants) that could proof or disprove that Jesus was the Christ:
-* "Plucking the beard" vs "strikes to the cheeks" (Isaiah 50:6)
+
+- "Plucking the beard" vs "strikes to the cheeks" (Isaiah 50:6)
 
 [Textual variants](#textual-variants) that could prove that Jesus was "the Servant" but intepreted differently by the Jews:
-* "Young woman" translated as "virgin" in LXX (Isaiah 7:14)
-* Difficult Hebrew word in Suffering Servant passage (Isaiah 52:14)
-* Missing word "light" in Suffering Servant passage (Isaiah 53:11)
+
+- "Young woman" translated as "virgin" in LXX (Isaiah 7:14)
+- Difficult Hebrew word in Suffering Servant passage (Isaiah 52:14)
+- Missing word "light" in Suffering Servant passage (Isaiah 53:11)

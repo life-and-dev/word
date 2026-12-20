@@ -16,7 +16,7 @@ keywords: theological terminology, bible translation, Christian jargon, Christia
 | [Forgiveness](terms/forgiveness.md)                        | Releases guilt or debt against the offender for wrongdoing            |
 | [Idolatry](terms/idolatry.md)                              | Misplaced allegiance and service                                      |
 | [Love](terms/love.md)                                      | 4 different Greek words are translated as "love"                      |
-| [Mediation](terms/mediator.md)                             | Jesus, the human mediator between the Father and humanity             |
+| [Mediation](https://son.ofgod.info/human#mediator)         | Jesus, the human mediator between the Father and humanity             |
 | [Offering](terms/worship/offering.md)                      | Anything valuable that one voluntarily give up to God                 |
 | [Repentance](https://kingdom.ofgod.info/life/repentance)   | The act of turning away from sin and turning towards God              |
 | [Sacrifice](terms/worship/sacrifice.md)                    | An offering of an animal or person's life to God                      |

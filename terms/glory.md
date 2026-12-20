@@ -5,7 +5,7 @@ keywords: glory, kabowd, doxa, God glory, divine splendor, biblical honor, trust
 
 # Glory
 
-In Scripture, the glory of God is not a side theme. It is central to how people see reality, respond to God, and live before Him. When God's glory is seen rightly, it leads to [worship](worship.md), [trust](https://ofgod.info/trust), and steady obedience. When it is ignored or reduced, people drift into self-reliance, sin, and spiritual [darkness](../../kingdom/darkness.md) (Jeremiah 17:5-8; Proverbs 3:5-7; James 1:14-15).
+In Scripture, the glory of God is not a side theme. It is central to how people see reality, respond to God, and live before Him. When God's glory is seen rightly, it leads to [worship](worship.md), [trust](https://ofgod.info/trust), and steady obedience. When it is ignored or reduced, people drift into self-reliance, sin, and spiritual [darkness](https://kingdom.ofgod.info/darkness) (Jeremiah 17:5-8; Proverbs 3:5-7; James 1:14-15).
 
 The Bible uses glory both for God's own majesty and for a derived honour given to human beings. The difference matters. God's glory is intrinsic and complete in itself. Human glory is received, reflected, and dependent on Him (Psalm 8:5-6; John 17:22; 1 Corinthians 11:7).
 

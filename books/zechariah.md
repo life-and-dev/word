@@ -100,7 +100,7 @@ Regardless of the attribution question, Matthew sees Zechariah's prophecy fulfil
 
 ### They Will Look on Him Whom They Pierced: Zechariah 12:10
 
-Perhaps Zechariah's most theologically profound [prophecy appears in chapter 12](https://prophecies.ofgod.info/messianic/zechariah-12-10):
+Perhaps Zechariah's most theologically profound [prophecy appears in chapter 12](https://prophecies.ofgod.info/trinitarian/zechariah-12-10):
 
 > And I will pour out on the house of David and the inhabitants of Jerusalem a spirit of compassion and supplication, so that, **when they look on me whom they have pierced, they shall mourn for him**, as one mourns for an only child, and weep bitterly over him, as one weeps over a firstborn. On that day the mourning in Jerusalem will be as great as the mourning for Hadad-rimmon in the plain of Megiddo. — Zechariah 12:10-11 (ESV)
 
@@ -364,7 +364,7 @@ The primary textual witnesses for Zechariah include:
 
 2. **Septuagint (LXX)**: The ancient Greek translation made in the 3rd-2nd centuries BCE, preserved in Codex Vaticanus (4th century CE), Codex Alexandrinus (5th century), and Codex Marchalianus (6th century).
 
-3. **Dead Sea Scrolls**: Most significantly, **[8ḤevXIIgr](https://www.deadseascrolls.org.il/explore-archives-by-manuscript/1077)** (the Greek Minor Prophets Scroll from Naḥal Ḥever) dating to the 1st century BCE or 1st century CE, which includes portions of Zechariah. In 2021, [additional fragments of Zechariah 8:16-17](https://www.antiquities.org.il/article_eng.aspx?id=4544) were discovered in the "Cave of Horror," belonging to this same scroll and written in Greek with the Tetragrammaton in paleo-Hebrew.
+3. **Dead Sea Scrolls**: Most significantly, **[8ḤevXIIgr](https://deadseascrolls.org.il/explore-the-archive)** (the Greek Minor Prophets Scroll from Naḥal Ḥever) dating to the 1st century BCE or 1st century CE, which includes portions of Zechariah. In 2021, [additional fragments of Zechariah 8:16-17](https://www.antiquities.org.il/article_eng.aspx?id=4544) were discovered in the "Cave of Horror," belonging to this same scroll and written in Greek with the Tetragrammaton in paleo-Hebrew.
 
 4. **Ancient Versions**: Syriac Peshitta, Latin Vulgate, and Aramaic Targums provide additional textual witnesses.
 

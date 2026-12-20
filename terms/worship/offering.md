@@ -58,13 +58,13 @@ The Hebrew word minchah (מִנְחָה) means "gift," "tribute," or "present." 
 
 ## Peace Offering
 
-The Hebrew word shelamim (שְׁלָמִים) is a [sacrifice](sacrifices.md) where the worshiper, the priest, and God all "share" in the meal.
+The Hebrew word shelamim (שְׁלָמִים) is a [sacrifice](sacrifice.md) where the worshiper, the priest, and God all "share" in the meal.
 
 * God's portion: The fat and certain internal parts were burned on the altar (the "sweet aroma").
 * ​The Priest's portion: Specific parts (like the breast and right thigh) were given to the priests.
 * ​The Worshiper's portion: The rest of the meat was returned to the person who brought it, to be eaten as a celebratory meal with family and friends.
 
-> ​"When his [offering](#offerings) (Qorban) is a [sacrifice](sacrifices.md) (Zebah) of a **peace offering (Shelamim)**, if he offers it of the herd... he shall offer it without blemish before the Lord." — Leviticus 3:1 (ESV)
+> ​"When his [offering](#offerings) (Qorban) is a [sacrifice](sacrifice.md) (Zebah) of a **peace offering (Shelamim)**, if he offers it of the herd... he shall offer it without blemish before the Lord." — Leviticus 3:1 (ESV)
 
 For example:
 
@@ -119,7 +119,7 @@ Without love, the burnt offering was useless:
 
 The Hebrew word chattat (חַטָּאת) is commonly translated as "sin offering" which is also the same Hebrew word for "sin".
 
-This type of [blood sacrifice](sacrifices.md) was offered as a [burnt offering](#burnt-offering) with the specific purpose of making atonement for sin. It required very specific rituals, a consecrated altar, and priestly mediation to symbolize the cleansing of sin:
+This type of [blood sacrifice](sacrifice.md) was offered as a [burnt offering](#burnt-offering) with the specific purpose of making atonement for sin. It required very specific rituals, a consecrated altar, and priestly mediation to symbolize the cleansing of sin:
 
 > And the LORD spoke to Moses, saying, "Speak to the people of Israel, saying, If anyone sins unintentionally in any of the LORD's commandments about things not to be done, and does any one of them, if it is the anointed priest who sins, thus bringing guilt on the people, then he shall offer for the sin that he has committed a bull from the herd without blemish to the LORD for a **sin offering**.
 >

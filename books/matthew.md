@@ -26,9 +26,9 @@ The primary challenge to traditional authorship concerns the literary relationsh
 
 ### Key Evidence for Matthean Authorship
 
-- **Unanimous Early Testimony:** The earliest Christian writers, like Papias (c. 60-130 CE) and Irenaeus (c. 130-202 CE), attribute the Gospel to Matthew. This [unbroken tradition](https://www.atrustworthygospel.com/does-the-early-church-unanimously-testify-that-matthew-wrote-the-gospel-of-matthew/), originating from a time when the apostles' testimony was still accessible, is a powerful argument for his authorship.
+- **Unanimous Early Testimony:** The earliest Christian writers, like Papias (c. 60-130 CE) and Irenaeus (c. 130-202 CE), attribute the Gospel to Matthew. This unbroken tradition, originating from a time when the apostles' testimony was still accessible, is a powerful argument for his authorship.
 - **Universal Manuscript Tradition:** Every ancient manuscript of the Gospel that bears a title names Matthew as the author. No competing author was ever suggested in antiquity.
-- **Internal Clues:** The author's familiarity with Jewish customs, Aramaic, and financial matters are all [internal clues](https://crossexamined.org/what-is-the-internal-evidence-for-the-authorship-of-matthews-gospel/) that fit the profile of a tax collector. The Gospel even uses the name "Matthew" for the tax collector called by Jesus (Matthew 9:9), whereas Mark and Luke use "Levi"—a subtle authorial signature.
+- **Internal Clues:** The author's familiarity with Jewish customs, Aramaic, and financial matters are all internal clues that fit the profile of a tax collector. The Gospel even uses the name "Matthew" for the tax collector called by Jesus (Matthew 9:9), whereas Mark and Luke use "Levi"—a subtle authorial signature.
 
 ## Purpose
 
@@ -378,7 +378,7 @@ Some manuscripts identify the prisoner as "Jesus Barabbas" rather than simply "B
 
 > "Whom do you want me to release for you: Jesus Barabbas or Jesus who is called Christ?"
 
-Several early witnesses support the longer reading, though it was dropped from most manuscripts, possibly because copyists found it theologically objectionable to apply Jesus' name to the criminal. If original, the detail intensifies the irony: Israel chooses Jesus-who-is-a-criminal over Jesus-who-is-Messiah. ([Source](https://www.tyndalehouse.com/explore/articles/what-was-barabbas-first-name/))
+Several early witnesses support the longer reading, though it was dropped from most manuscripts, possibly because copyists found it theologically objectionable to apply Jesus' name to the criminal. If original, the detail intensifies the irony: Israel chooses Jesus-who-is-a-criminal over Jesus-who-is-Messiah. ([Source](https://tyndalehouse.com/2022/04/14/jesus-barabbas-or-jesus-christ))
 
 ### The Spear Thrust (Matthew 27:49)
 

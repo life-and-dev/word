@@ -442,7 +442,7 @@ However, the longer reading has substantial manuscript support and theological c
 
 The variant concerns a second occurrence of δι’ αὐτοῦ (“through him”) after the reference to the blood of the cross. Both readings retain the first “through him” and connect reconciliation with the blood of the cross. The longer reading repeats “through him”; the shorter does not.
 
-The [NET textual note](https://classic.net.bible.org/verse.php?book=Col&chapter=1&verse=20) and [STEP apparatus](https://www.stepbible.org/?q=version=VarApp@reference=Col.1) report manuscript evidence. Neither reading explicitly calls Christ God. For the separate questions of grammar and interpretation, see [God the Father and Jesus in Colossians](#god-the-father-and-jesus-in-colossians).
+The [NET textual note](https://netbible.org/bible/Colossians+1) and [STEP apparatus](https://www.stepbible.org/?q=version=VarApp@reference=Col.1) report manuscript evidence. Neither reading explicitly calls Christ God. For the separate questions of grammar and interpretation, see [God the Father and Jesus in Colossians](#god-the-father-and-jesus-in-colossians).
 
 ### Colossians 1:24 - "His Afflictions" vs. "The Afflictions of Christ"
 
@@ -623,7 +623,7 @@ Proposed resolutions of apparent [contradictions](#contradictions):
 
 Debated [textual variants](#textual-variants):
 
-- [“Through his blood”](#colossians-114---through-his-blood) (Colossians 1:14): The generally preferred shorter reading omits the phrase; the longer reading includes it and has manuscript support. The [longer reading identifies Jesus' blood as God the Father's own blood](https://son.ofgod.info/divine/body-of-god.md#colossians-114-through-his-blood) in support of Christ's divinity. It reads “in whom” as referring to the Father, although the immediately preceding referent is His son. However, [Ephesians 1:7](ephesians.md#chapter-1-spiritual-blessings-in-christ-and-prayer-for-wisdom-ephesians-11-23) links redemption to Christ's blood and does not establish this Christology.
+- [“Through his blood”](#colossians-114---through-his-blood) (Colossians 1:14): The generally preferred shorter reading omits the phrase; the longer reading includes it and has manuscript support. The [longer reading identifies Jesus' blood as God the Father's own blood](https://son.ofgod.info/divine/body-of-god#colossians-114-through-his-blood) in support of Christ's divinity. It reads “in whom” as referring to the Father, although the immediately preceding referent is His son. However, [Ephesians 1:7](ephesians.md#chapter-1-spiritual-blessings-in-christ-and-prayer-for-wisdom-ephesians-11-23) links redemption to Christ's blood and does not establish this Christology.
 - [The wording of God's mystery](#colossians-22---the-mystery-of-god) (Colossians 2:2): Manuscripts differ in their references to the Father and Christ. [Ephesians 3:3-6](ephesians.md#chapter-3-the-mystery-revealed-and-pauls-prayer-for-strength-ephesians-31-21) elaborates the mystery.
 - [“Has not seen” or “has seen”](#colossians-218---has-not-seen-vs-has-seen) (Colossians 2:18): Both readings are discussed, with different implications for the criticism of visions.
 

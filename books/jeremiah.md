@@ -91,7 +91,7 @@ For centuries, scholars debated which version was more "original." The discovery
 Today, the scholarly consensus is that the **shorter text, represented by the LXX, is the earlier edition**. The **longer Masoretic Text (MT) is seen as a later edition** that was expanded over time with additional material and clarifications. Therefore, while **most Bibles are based on the longer MT**, the shorter LXX likely gives us a glimpse into an earlier stage of Jeremiah's composition.
 
 External resources:
-- [The Two Texts of Jeremiah (Biblical Archaeology Society)](https://www.biblicalarchaeology.org/daily/biblical-topics/hebrew-bible/the-two-texts-of-jeremiah/)
+- [The Two Texts of Jeremiah (Biblical Archaeology Society)](https://library.biblicalarchaeology.org/article/the-book-of-jeremiah-a-work-in-progress)
 - [The Septuagint and the Masoretic Text in the Book of Jeremiah (Georgia Southern University)](https://digitalcommons.georgiasouthern.edu/cgi/viewcontent.cgi?article=1000&context=etd)
 - [Textual Growth in the Book of Jeremiah (Torch Trinity Journal)](https://www.ttgst.ac.kr/wp-content/uploads/2021/11/02-%E1%84%80%E1%85%B5%E1%86%B7%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%AE-%E1%84%80%E1%85%AD%E1%84%89%E1%85%AE%E1%84%82%E1%85%B5%E1%86%B7-2.pdf)
 
@@ -295,7 +295,7 @@ Both perspectives acknowledge the problems exist, differing primarily in whether
 2. **Age issues**: If Jeremiah was a "youth" (*na'ar*) in 627 BCE, he would be quite old by 586 BCE
 3. **Jeremiah 3:6** dates an oracle to "the days of Josiah" but seems to reflect post-reform theology
 
-*This dating is present in both the Masoretic Text (MT) and Septuagint (LXX), making it an early tradition rather than a later editorial addition specific to the MT. For discussion of MT vs. LXX differences in Jeremiah, see [The Two Texts of Jeremiah (Biblical Archaeology Society)](https://www.biblicalarchaeology.org/daily/biblical-topics/hebrew-bible/the-two-texts-of-jeremiah/).*
+*This dating is present in both the Masoretic Text (MT) and Septuagint (LXX), making it an early tradition rather than a later editorial addition specific to the MT. For discussion of MT vs. LXX differences in Jeremiah, see [The Two Texts of Jeremiah (Biblical Archaeology Society)](https://library.biblicalarchaeology.org/article/the-book-of-jeremiah-a-work-in-progress).*
 
 **Proposed Solutions**:
 1. **Two Jeremiahs theory** - An early prophet and later one whose works were combined
@@ -552,9 +552,9 @@ Every measurable aspect of these prophecies was fulfilled according to historian
 | Jeremiah 25:8-11  | [The Fall of Jerusalem](https://prophecies.ofgod.info/political/jeremiah-25-8)                   |
 | Jeremiah 25:11-12 | [Seventy Years of Babylonian Dominance](https://prophecies.ofgod.info/political/jeremiah-25-11)  |
 | Jeremiah 29:10    | [Seventy Years Until Jewish Restoration](https://prophecies.ofgod.info/political/jeremiah-29-10) |
-| Jeremiah 32:4-5   | [The Fate of King Zedekiah](https://prophecies.ofgod.info/political/jeremiah-32-4)               |
+| Jeremiah 32:4-5   | [The Fate of King Zedekiah](https://prophecies.ofgod.info/political)               |
 | Jeremiah 46:2-12  | [The Battle of Carchemish](https://prophecies.ofgod.info/political/jeremiah-46-2)                |
-| Jeremiah 46:25-26 | [Egypt's Punishment and Restoration](https://prophecies.ofgod.info/political/jeremiah-46-25)     |
+| Jeremiah 46:25-26 | [Egypt's Punishment and Restoration](https://prophecies.ofgod.info/political)     |
 
 ### Christian Fulfillment
 
@@ -570,7 +570,7 @@ Conflicting strong evidence could be provided that these prophecies were fulfill
 
 | Verse           | Prophecy                                                                         |
 | --------------- | -------------------------------------------------------------------------------- |
-| Jeremiah 34:4-5 | [Zedekiah's Peaceful Death](https://prophecy.ofgod.info/political/jeremiah-34-4) |
+| Jeremiah 34:4-5 | [Zedekiah's Peaceful Death](https://prophecies.ofgod.info/political) |
 
 ### Explainable Issues
 
