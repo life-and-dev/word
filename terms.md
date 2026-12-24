@@ -56,14 +56,15 @@ keywords: theological terminology, bible translation, Christian jargon, Christia
 
 ## Other Nouns
 
-| Term                                               | Meaning                                                              |
-| -------------------------------------------------- | -------------------------------------------------------------------- |
-| [Covenant](https://kingdom.ofgod.info/covenants)   | A binding agreement between two or more parties                      |
-| [Gospel](terms/gospel.md)                          | The word from God that should be taught to the world                 |
-| [Mystery](https://church.ofgod.info/terms/mystery) | A theological term often used to defend illogical doctrines          |
-| [Name](terms/name.md)                              | Could be a designation, but usually used in the context of authority |
-| [Sabbath](terms/sabbath.md)                        | The set apart day that God commanded people should rest              |
-| [Testimony](terms/testimony.md)                    | The act of publically sharing one's faith and experiences with God   |
-| [Word](https://son.ofgod.info/titles/word)         | Speech, statement, utterance, analogy, plan or promise               |
+| Term                                                   | Meaning                                                                             |
+| ------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| [Communion](https://church.ofgod.info/terms/communion) | Fellowship through shared bread and wine in remembrance of Jesus Christ's sacrifice |
+| [Covenant](https://kingdom.ofgod.info/covenants)       | A binding agreement between two or more parties                                     |
+| [Gospel](terms/gospel.md)                              | The word from God that should be taught to the world                                |
+| [Mystery](https://church.ofgod.info/terms/mystery)     | A theological term often used to defend illogical doctrines                         |
+| [Name](terms/name.md)                                  | Could be a designation, but usually used in the context of authority                |
+| [Sabbath](terms/sabbath.md)                            | The set apart day that God commanded people should rest                             |
+| [Testimony](terms/testimony.md)                        | The act of publically sharing one's faith and experiences with God                  |
+| [Word](https://son.ofgod.info/titles/word)             | Speech, statement, utterance, analogy, plan or promise                              |
 
 For see also [Church Terminology](https://church.ofgod.info/terms) for more non-biblical Christian terminology.
