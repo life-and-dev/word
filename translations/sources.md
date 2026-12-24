@@ -61,6 +61,12 @@ The Textus Receptus (TR) is a name for a tradition of printed Greek New Testamen
 
 A modern critical edition compares variant readings from many witnesses to make an edited Greek text. It does not rely only on Sinaiticus and Vaticanus. The Münster institute describes one method for studying relationships among witnesses, the [Coherence-Based Genealogical Method](https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html). The UBS and Nestle-Aland editions named in the diagram are printed critical editions, not manuscripts. Their edited texts and notes make evidence accessible, but editions and translators can differ in their assessment of readings. Earlier surviving copies can offer valuable evidence, but age alone does not prove a reading is accurate.
 
+### Hebrew Gospel Manuscripts
+
+[Hebrew Gospels](https://www.hebrewgospels.com/manuscripts) lists four Hebrew Gospel witnesses. It identifies Vatican Ebr. 100 as containing Matthew, Mark, Luke and John. It classifies JTS Breslau 233, St. Petersburg A 207 and NLI Hebrew 8°751 as containing Shem Tov Matthew and its *Sephardic* version of Mark, Luke and John.
+
+The [Vatican Library catalogue](https://digi.vatlib.it/mss/detail/196295) dates the copying of Vatican Ebr. 100 to the late fifteenth century. [Casanellas (2024)](https://cbcat.abcat.cat/wp-content/uploads/sites/89/2024/07/CasanellasP_FirstHebTrans4Gospels.pdf) identifies its Catalan source text with the Fourteenth-century Bible Gospel text preserved in the Peiresc manuscript; the Catalan Bible was translated from the Latin Vulgate. Peiresc is a surviving witness to that text, not a proven direct exemplar. The Hebrew translation predates the surviving Vatican copy and was made from Catalan, not directly from Latin. Its translator and original Hebrew exemplar remain unidentified; see also the [textual and contextual study](https://www.manchesterjewishstudies.org/melilah-2014-vol-11). The manuscript's copying date is not the date of the translation or of the original composition of the Gospels. Copying dates for the other three witnesses are not established here.
+
 ### Latin and Syriac
 
 The Latin Vulgate is a translation tradition, associated especially with Jerome, not a replacement for the Hebrew, Aramaic and Greek compositions. Its long use and surviving copies provide evidence of the Latin Bible's history, but its manuscripts and editions have their own copying history. Differences from other witnesses may reflect translation or later transmission rather than a different source text.
@@ -157,6 +163,20 @@ flowchart LR
             UBS4NA27[UBS4 and NA27 Greek editions]
         end
     end
+    subgraph HGW["Hebrew Gospel manuscripts"]
+        VAT[Vatican Ebr. 100]
+        JTS[JTS Breslau 233]
+        SP[St. Petersburg A 207]
+        NLI["NLI Hebrew 8°751"]
+    end
+    EMARK[Hebrew Gospels English Mark]
+    ELUKE[Hebrew Gospels English Luke]
+    VGOS -.->|Hebrew translation| VAT
+    VAT -.->|translated into: Mark| EMARK
+    VAT -.->|translated into: Luke| ELUKE
+    JTS -.->|translated into: Luke| ELUKE
+    SP -.->|translated into: Luke| ELUKE
+    NLI -.->|translated into: Luke| ELUKE
     GREEK -.->|manuscript evidence for: Erasmus and later TR editors| TR
     GREEK -.->|manuscript evidence for: selections vary by edition| CRITICAL
     VGOS -->|translated into| DR
@@ -180,6 +200,8 @@ flowchart LR
     KHAB -->|translated into: 22-book NT| PWL
     CRAW -->|translated into: 2 Peter, 2–3 John, Jude, Revelation| PWL
 ```
+
+[Casanellas (2024)](https://cbcat.abcat.cat/wp-content/uploads/sites/89/2024/07/CasanellasP_FirstHebTrans4Gospels.pdf) identifies the Catalan source of the Hebrew translation with the Fourteenth-century Bible Gospel text witnessed by Peiresc; the Catalan Bible was translated from the Vulgate. Peiresc is not established as the direct exemplar, and the Hebrew translator and original exemplar remain unidentified. The [Vatican Library catalogue](https://digi.vatlib.it/mss/detail/196295) dates Vatican Ebr. 100 to the late fifteenth century, after the Hebrew translation. The diagram does not assign this Catalan source to the other witnesses. [Hebrew Gospels](https://www.hebrewgospels.com/manuscripts) identifies all four manuscripts as Hebrew Gospel witnesses. Its [Mark edition](https://www.hebrewgospels.com/mark) presents a literal English translation of Vatican Ebr. 100, while its [Luke edition](https://www.hebrewgospels.com/luke) uses all four witnesses. The Luke text node represents their texts collectively, not a claim that the manuscripts are identical or descend from one another. These arrows describe Mark and Luke only, not a translation of the whole Bible.
 
 The Greek manuscript node represents multiple witnesses, not a single manuscript or a claim that every witness was used in every edition. Erasmus's 1516 edition drew on a small group of Greek manuscripts; the TR comprises multiple editions with their own editorial histories ([Combs](https://dbts.edu/wp-content/uploads/1996/10/Erasmus-and-the-Textus-Receptus-Combs.pdf)). Critical editions, including UBS3, corrected UBS4, UBS4 and NA27, use broader manuscript evidence, with selections varying by edition ([study of the Greek New Testament](https://epub.ub.uni-muenchen.de/42767/)); the arrows do not assert a particular manuscript was used in each edition.
 
@@ -208,6 +230,7 @@ English revision relationships describe literary history, not a substitute for c
 - **NLT:** Uses BHS for the Old Testament and UBS4 and NA27 for the New Testament; the Dead Sea Scrolls were consulted for the Old Testament. Its project began as a planned revision of The Living Bible, but that plan does not make The Living Bible its translation base ([Tyndale translation process](https://www.tyndale.com/sites/nlt/translation-process); [Tyndale on translation](https://sites.tyndale.com/tyndalebibles/how-to-translate-a-bible/)).
 - **ESV:** Its current [preface](https://www.esv.org/preface/) identifies Biblia Hebraica Stuttgartensia (BHS) and the UBS fifth and Nestle-Aland 28th Greek editions as its primary printed sources.
 - **LSB:** The Legacy Standard Bible is based on the NASB 1995, not the 2020 revision. Its [foreword](https://lsbible.org/foreword/) identifies Nestle-Aland 27, with Nestle-Aland 28 for the General Epistles; its [FAQ](https://lsbible.org/faq/is-the-lsb-a-new-translation/) explains its relationship to the NASB.
+- **Hebrew Gospels Bible:** The project describes its [English Mark](https://www.hebrewgospels.com/mark) as a literal translation of Vatican Ebr. 100. For [Luke](https://www.hebrewgospels.com/luke), it says the transcript and English translation use all four [Hebrew Gospel witnesses](#hebrew-gospel-manuscripts). These book-specific statements do not establish identical sources for other books.
 
 ## Afrikaans Bible Translations
 
